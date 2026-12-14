@@ -1,178 +1,283 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Painel WL Translog</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap">
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#0f1117;color:#e0e0e0;min-height:100vh}
-.header{background:linear-gradient(135deg,#1a1f2e,#252b3b);padding:20px 24px;border-bottom:1px solid #2d3348}
-.header h1{font-size:1.4rem;color:#fff;font-weight:600}
-.header p{color:#8b92a5;font-size:.85rem;margin-top:4px}
-.container{max-width:900px;margin:0 auto;padding:16px}
-.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
-.tab{padding:8px 16px;border-radius:8px;border:1px solid #2d3348;background:#1a1f2e;color:#8b92a5;cursor:pointer;font-size:.85rem;transition:all .2s}
-.tab.active{background:#2563eb;color:#fff;border-color:#2563eb}
-.tab:hover:not(.active){background:#252b3b;color:#e0e0e0}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-bottom:20px}
-.stat{background:#1a1f2e;border:1px solid #2d3348;border-radius:10px;padding:14px 16px;text-align:center}
-.stat .label{font-size:.75rem;color:#8b92a5;text-transform:uppercase;letter-spacing:.5px}
-.stat .value{font-size:1.5rem;font-weight:700;color:#fff;margin-top:4px}
-.stat .value.green{color:#22c55e}
-.stat .value.blue{color:#3b82f6}
-table{width:100%;border-collapse:collapse;background:#1a1f2e;border-radius:10px;overflow:hidden;border:1px solid #2d3348}
-th{background:#252b3b;padding:10px 12px;text-align:left;font-size:.75rem;color:#8b92a5;text-transform:uppercase;letter-spacing:.5px;position:sticky;top:0}
-td{padding:10px 12px;border-top:1px solid #1e2333;font-size:.85rem}
-tr:hover td{background:#1e2333}
-.base-tag{display:inline-block;padding:2px 8px;border-radius:4px;font-size:.7rem;font-weight:600}
-.base-zd{background:#1e3a5f;color:#60a5fa}
-.base-es{background:#3b1f3a;color:#c084fc}
-.pix-cell{font-family:monospace;font-size:.8rem;color:#94a3b8}
-.empty{text-align:center;padding:40px;color:#8b92a5}
-.filter-row{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap}
-.filter-btn{padding:4px 12px;border-radius:6px;border:1px solid #2d3348;background:transparent;color:#8b92a5;cursor:pointer;font-size:.8rem}
-.filter-btn.active{background:#1e3a5f;color:#60a5fa;border-color:#1e3a5f}
-.updated{font-size:.75rem;color:#4b5563;text-align:center;margin-top:20px;padding:10px}
-@media(max-width:600px){
-  .stats{grid-template-columns:repeat(2,1fr)}
-  td,th{padding:8px 6px;font-size:.78rem}
-  .container{padding:10px}
+:root{
+  --bg:#12171d;--panel:#1b222a;--ink:#e7ecf1;--muted:#97a3b0;--line:#2e3843;
+  --accent:#ff7a3d;--accent-ink:#1a0d05;--ok:#69db7c;--warn:#f2c14e;--bad:#ff8787;--chip:#26303a;
+  --display:"Archivo",system-ui,sans-serif;--body:"Archivo",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace;
+  --shadow:none;color-scheme:dark;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.45 var(--body)}
+.app{max-width:1100px;margin:0 auto;padding:24px 16px 60px}
+
+/* HEADER */
+.header{display:flex;align-items:center;gap:14px;padding-bottom:20px;border-bottom:1px solid var(--line);margin-bottom:24px;position:relative}
+.header::after{content:"";position:absolute;left:0;bottom:-1px;width:72px;height:3px;border-radius:3px;background:var(--accent)}
+.logo{width:44px;height:44px;border-radius:12px;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font:800 11px var(--display);letter-spacing:.04em;flex:none}
+.header h1{font:800 clamp(22px,4vw,30px)/1.15 var(--display);letter-spacing:-.02em}
+.header p{color:var(--muted);font-size:13px;margin-top:2px}
+
+/* QUINZENA TABS */
+.qtabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}
+.qtab{font:600 13px var(--body);padding:8px 16px;border-radius:99px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;transition:all .15s}
+.qtab:hover{border-color:var(--muted)}
+.qtab.active{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);box-shadow:0 2px 10px rgba(255,122,61,.25)}
+
+/* BASE FILTERS */
+.filters{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:20px}
+.fbtn{font:600 13px var(--body);padding:6px 14px;border-radius:99px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;transition:all .15s}
+.fbtn:hover{border-color:var(--muted)}
+.fbtn.active{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+
+/* STATS GRID */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-bottom:22px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;display:grid;gap:4px}
+.stat .label{font:600 11px var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.stat .value{font:700 28px var(--display);letter-spacing:-.02em}
+.stat .value.money{font-family:var(--mono);font-size:22px;color:var(--ok)}
+.stat .value.money.liq{color:var(--accent)}
+
+/* TABLE */
+.tablebox{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.tablescroll{overflow-x:auto;max-height:600px;overflow-y:auto}
+table{border-collapse:collapse;width:100%;font:13px var(--mono);font-variant-numeric:tabular-nums}
+th{position:sticky;top:0;z-index:2;background:var(--panel);font:600 11px var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding:12px 14px;border-bottom:2px solid var(--line);text-align:left;white-space:nowrap;cursor:pointer;user-select:none}
+th:hover{color:var(--ink)}
+th .arrow{font-size:10px;margin-left:4px;opacity:.5}
+th.sorted .arrow{opacity:1;color:var(--accent)}
+td{padding:10px 14px;border-bottom:1px solid var(--line);white-space:nowrap}
+tr:last-child td{border-bottom:none}
+tr:hover td{background:rgba(255,255,255,.03)}
+.base-tag{font:600 11px var(--body);padding:3px 8px;border-radius:99px;display:inline-block;letter-spacing:.02em}
+.base-zd{background:rgba(255,122,61,.15);color:var(--accent)}
+.base-es{background:rgba(105,219,124,.15);color:var(--ok)}
+.base-vl{background:rgba(242,193,78,.15);color:var(--warn)}
+td.num{text-align:right;font-variant-numeric:tabular-nums}
+td.pix{font-size:11px;color:var(--muted);max-width:180px;overflow:hidden;text-overflow:ellipsis}
+
+/* FOOTER */
+.footer{text-align:center;color:var(--muted);font-size:12px;margin-top:32px;padding-top:16px;border-top:1px solid var(--line)}
+
+/* LOADING */
+.loading{text-align:center;padding:60px 20px;color:var(--muted);font-size:14px}
+.spinner{width:28px;height:28px;border:3px solid var(--line);border-top-color:var(--accent);border-radius:50%;animation:spin .7s linear infinite;margin:0 auto 12px}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* EMPTY */
+.empty{text-align:center;padding:40px 20px;color:var(--muted);font-size:14px}
+
+/* SEARCH */
+.search-box{margin-bottom:14px}
+.search-box input{font:500 14px var(--body);padding:10px 14px;border:1px solid var(--line);border-radius:8px;background:var(--chip);color:var(--ink);width:100%;max-width:320px;outline:none;transition:border-color .15s}
+.search-box input:focus{border-color:var(--accent)}
+.search-box input::placeholder{color:var(--muted)}
+
+@media (max-width:600px){
+  .stats{grid-template-columns:1fr 1fr}
+  .stat .value{font-size:22px}
+  .stat .value.money{font-size:17px}
+  td,th{padding:8px 10px;font-size:12px}
 }
 </style>
 </head>
 <body>
-<div class="header">
-  <h1>Painel WL Translog</h1>
-  <p>Folha de Pagamento - Motoristas</p>
-</div>
-<div class="container">
-  <div class="tabs" id="tabs"></div>
-  <div class="filter-row" id="filters"></div>
-  <div class="stats" id="stats"></div>
-  <div id="table-container"></div>
-  <div class="updated" id="updated"></div>
+<div class="app">
+  <div class="header">
+    <div class="logo">WL</div>
+    <div>
+      <h1>Painel WL Translog</h1>
+      <p>Folha de Pagamento &mdash; Motoristas</p>
+    </div>
+  </div>
+
+  <div id="root">
+    <div class="loading"><div class="spinner"></div>Carregando dados...</div>
+  </div>
+
+  <div class="footer">WL Translog &bull; Administrativo SPX</div>
 </div>
 
 <script>
-let dados = {};
-let currentQ = null;
-let currentBase = 'TODAS';
-
-async function init() {
-  try {
-    const r = await fetch('dados.json?' + Date.now());
-    dados = await r.json();
-  } catch(e) {
-    document.getElementById('table-container').innerHTML = '<div class="empty">Erro ao carregar dados</div>';
+(async()=>{
+  const root=document.getElementById("root");
+  let dados;
+  try{
+    const r=await fetch("dados.json");
+    if(!r.ok) throw new Error(r.status);
+    dados=await r.json();
+  }catch(e){
+    root.innerHTML='<div class="empty">Erro ao carregar dados.json</div>';
     return;
   }
 
-  const quinzenas = Object.keys(dados).sort();
-  if (!quinzenas.length) {
-    document.getElementById('table-container').innerHTML = '<div class="empty">Nenhum dado encontrado</div>';
-    return;
-  }
-
-  renderTabs(quinzenas);
-  selectQ(quinzenas[quinzenas.length - 1]);
-}
-
-function renderTabs(quinzenas) {
-  const el = document.getElementById('tabs');
-  el.innerHTML = quinzenas.map(q => {
-    const [y, m, n] = q.split('-');
-    const meses = ['','Jan','Fev','Mar','Abr','Mai','Jun','Jul','Ago','Set','Out','Nov','Dez'];
-    const label = n + 'Q ' + meses[parseInt(m)] + '/' + y;
-    return '<button class="tab" data-q="' + q + '">' + label + '</button>';
-  }).join('');
-  el.addEventListener('click', e => {
-    if (e.target.dataset.q) selectQ(e.target.dataset.q);
+  const quinzenas=Object.keys(dados).sort((a,b)=>{
+    const [ya,qa]=a.split("-");const [yb,qb]=b.split("-");
+    return ya-yb||qa-qb;
   });
-}
+  if(!quinzenas.length){root.innerHTML='<div class="empty">Nenhuma quinzena encontrada</div>';return;}
 
-function selectQ(q) {
-  currentQ = q;
-  currentBase = 'TODAS';
-  document.querySelectorAll('.tab').forEach(t => t.classList.toggle('active', t.dataset.q === q));
-  renderFilters();
-  render();
-}
+  let qAtiva=quinzenas[quinzenas.length-1];
+  let baseAtiva="Todas";
+  let busca="";
+  let sortCol=null,sortDir=1;
 
-function renderFilters() {
-  const motoristas = dados[currentQ]?.porMotorista || [];
-  const bases = [...new Set(motoristas.map(m => m.base || 'SEM BASE'))].sort();
-  const el = document.getElementById('filters');
-  el.innerHTML = '<button class="filter-btn active" data-base="TODAS">Todas</button>' +
-    bases.map(b => '<button class="filter-btn" data-base="' + b + '">' + b + '</button>').join('');
-  el.addEventListener('click', e => {
-    if (e.target.dataset.base) {
-      currentBase = e.target.dataset.base;
-      el.querySelectorAll('.filter-btn').forEach(b => b.classList.toggle('active', b.dataset.base === currentBase));
-      render();
+  function label(q){
+    const p=q.split("-");
+    if(p.length===2){
+      const ms=["","Jan","Fev","Mar","Abr","Mai","Jun","Jul","Ago","Set","Out","Nov","Dez"];
+      return(p[1]==="1"?"1ª Q ":"2ª Q ")+ms[+p[0].split("-")[0]?.length>2?+p[0].slice(-2):0]+"/"+p[0];
     }
-  });
-}
-
-function render() {
-  let motoristas = dados[currentQ]?.porMotorista || [];
-  if (currentBase !== 'TODAS') {
-    motoristas = motoristas.filter(m => (m.base || 'SEM BASE') === currentBase);
+    // format like 2026-11-2 → "2ª Q Nov/2026"
+    const m=q.match(/(\d{4})-(\d{1,2})-(\d)/);
+    if(m){
+      const ms=["","Jan","Fev","Mar","Abr","Mai","Jun","Jul","Ago","Set","Out","Nov","Dez"];
+      return m[3]+"ª Q "+ms[+m[2]]+"/"+m[1];
+    }
+    return q;
   }
 
-  // Stats
-  const totalPct = motoristas.reduce((s, m) => s + (parseFloat(m.pacotes) || 0), 0);
-  const totalBruto = motoristas.reduce((s, m) => s + (parseFloat(String(m.bruto || m.liquido || 0).replace(',','.')) || 0), 0);
-  const totalLiquido = motoristas.reduce((s, m) => s + (parseFloat(String(m.liquido || 0).replace(',','.')) || 0), 0);
-
-  document.getElementById('stats').innerHTML =
-    '<div class="stat"><div class="label">Motoristas</div><div class="value blue">' + motoristas.length + '</div></div>' +
-    '<div class="stat"><div class="label">Total Pacotes</div><div class="value">' + totalPct.toLocaleString('pt-BR') + '</div></div>' +
-    '<div class="stat"><div class="label">Total Bruto</div><div class="value green">R$ ' + totalBruto.toLocaleString('pt-BR', {minimumFractionDigits:2}) + '</div></div>' +
-    '<div class="stat"><div class="label">Total Liquido</div><div class="value green">R$ ' + totalLiquido.toLocaleString('pt-BR', {minimumFractionDigits:2}) + '</div></div>';
-
-  // Table
-  if (!motoristas.length) {
-    document.getElementById('table-container').innerHTML = '<div class="empty">Nenhum motorista encontrado</div>';
-    return;
+  function getBases(list){
+    const s=new Set();list.forEach(m=>s.add(m.base||"?"));
+    return [...s].sort();
   }
 
-  let html = '<table><thead><tr><th>#</th><th>Motorista</th><th>Base</th><th>Pacotes</th><th>R$/pct</th><th>Bruto</th><th>Desconto</th><th>Liquido</th><th>PIX</th></tr></thead><tbody>';
-  motoristas.sort((a, b) => (a.nome || '').localeCompare(b.nome || ''));
-  motoristas.forEach((m, i) => {
-    const base = m.base || '-';
-    const baseClass = base.includes('DOCA') ? 'base-zd' : (base.includes('ESTREITO') ? 'base-es' : '');
-    const pct = m.pct || m.valor || '-';
-    const bruto = m.bruto || m.liquido || '-';
-    const desc = m.desconto || '0';
-    const liq = m.liquido || '-';
-    const pix = m.pix || '-';
+  function fmt(v){
+    if(v==null||v==="")return"-";
+    const n=typeof v==="string"?parseFloat(v.replace(",",".")):v;
+    if(isNaN(n))return v;
+    return"R$ "+n.toLocaleString("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:2});
+  }
+  function fmtN(v){
+    if(v==null||v==="")return"-";
+    const n=typeof v==="string"?parseFloat(v.replace(",",".")):v;
+    if(isNaN(n))return v;
+    return n.toLocaleString("pt-BR");
+  }
 
-    html += '<tr>' +
-      '<td>' + (i+1) + '</td>' +
-      '<td><strong>' + (m.nome || '-') + '</strong></td>' +
-      '<td><span class="base-tag ' + baseClass + '">' + base + '</span></td>' +
-      '<td>' + (m.pacotes || 0) + '</td>' +
-      '<td>' + pct + '</td>' +
-      '<td>' + formatMoney(bruto) + '</td>' +
-      '<td>' + formatMoney(desc) + '</td>' +
-      '<td><strong>' + formatMoney(liq) + '</strong></td>' +
-      '<td class="pix-cell">' + pix + '</td>' +
-      '</tr>';
-  });
-  html += '</tbody></table>';
-  document.getElementById('table-container').innerHTML = html;
-  document.getElementById('updated').textContent = 'Atualizado em ' + new Date().toLocaleString('pt-BR');
-}
+  function render(){
+    const list=dados[qAtiva]?.porMotorista||[];
+    const bases=getBases(list);
+    let filtered=baseAtiva==="Todas"?list:list.filter(m=>(m.base||"?")=== baseAtiva);
+    if(busca){
+      const q=busca.toLowerCase();
+      filtered=filtered.filter(m=>(m.nome||"").toLowerCase().includes(q));
+    }
 
-function formatMoney(v) {
-  if (v === '-' || v === '0' || v === 0) return v;
-  const n = parseFloat(String(v).replace(',', '.'));
-  if (isNaN(n)) return v;
-  return 'R$ ' + n.toLocaleString('pt-BR', {minimumFractionDigits: 2});
-}
+    // sorting
+    if(sortCol!==null){
+      const key=["nome","base","pacotes","bruto","desconto","liquido","pix"][sortCol];
+      filtered=[...filtered].sort((a,b)=>{
+        let va=a[key],vb=b[key];
+        if(typeof va==="string"&&!isNaN(parseFloat(va.replace(",","."))))va=parseFloat(va.replace(",","."));
+        if(typeof vb==="string"&&!isNaN(parseFloat(vb.replace(",","."))))vb=parseFloat(vb.replace(",","."));
+        if(va==null)va="";if(vb==null)vb="";
+        if(typeof va==="number"&&typeof vb==="number")return(va-vb)*sortDir;
+        return String(va).localeCompare(String(vb),"pt-BR")*sortDir;
+      });
+    }
 
-init();
+    // totals
+    let totPac=0,totBruto=0,totDesc=0,totLiq=0;
+    filtered.forEach(m=>{
+      const p=typeof m.pacotes==="string"?parseFloat(m.pacotes.replace(",",".")):m.pacotes||0;
+      const b=typeof m.bruto==="string"?parseFloat(m.bruto.replace(",",".")):m.bruto||0;
+      const d=typeof m.desconto==="string"?parseFloat(m.desconto.replace(",",".")):m.desconto||0;
+      const l=typeof m.liquido==="string"?parseFloat(m.liquido.replace(",",".")):m.liquido||0;
+      totPac+=p;totBruto+=b;totDesc+=d;totLiq+=l;
+    });
+
+    function baseClass(b){
+      if(!b)return"";
+      const u=b.toUpperCase();
+      if(u.includes("DOCA"))return"base-zd";
+      if(u.includes("ESTREITO"))return"base-es";
+      if(u.includes("VALEN"))return"base-vl";
+      return"";
+    }
+
+    function arw(i){
+      if(sortCol!==i)return'<span class="arrow">▲</span>';
+      return'<span class="arrow">'+(sortDir===1?"▲":"▼")+'</span>';
+    }
+
+    root.innerHTML=`
+      <div class="qtabs">
+        ${quinzenas.map(q=>`<button class="qtab${q===qAtiva?" active":""}" data-q="${q}">${label(q)}</button>`).join("")}
+      </div>
+      <div class="filters">
+        <button class="fbtn${baseAtiva==="Todas"?" active":""}" data-b="Todas">Todas</button>
+        ${bases.map(b=>`<button class="fbtn${b===baseAtiva?" active":""}" data-b="${b}">${b}</button>`).join("")}
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="label">Motoristas</div><div class="value">${filtered.length}</div></div>
+        <div class="stat"><div class="label">Total Pacotes</div><div class="value">${fmtN(totPac)}</div></div>
+        <div class="stat"><div class="label">Total Bruto</div><div class="value money">${fmt(totBruto)}</div></div>
+        <div class="stat"><div class="label">Total Líquido</div><div class="value money liq">${fmt(totLiq)}</div></div>
+      </div>
+      <div class="search-box"><input type="text" placeholder="Buscar motorista..." value="${busca}"></div>
+      <div class="tablebox"><div class="tablescroll">
+        <table>
+          <thead><tr>
+            <th style="width:36px">#</th>
+            <th class="${sortCol===0?"sorted":""}" data-s="0">Motorista ${arw(0)}</th>
+            <th class="${sortCol===1?"sorted":""}" data-s="1">Base ${arw(1)}</th>
+            <th class="${sortCol===2?"sorted":""}" data-s="2" style="text-align:right">Pacotes ${arw(2)}</th>
+            <th style="text-align:right">R$/Pct</th>
+            <th class="${sortCol===3?"sorted":""}" data-s="3" style="text-align:right">Bruto ${arw(3)}</th>
+            <th class="${sortCol===4?"sorted":""}" data-s="4" style="text-align:right">Desconto ${arw(4)}</th>
+            <th class="${sortCol===5?"sorted":""}" data-s="5" style="text-align:right">Líquido ${arw(5)}</th>
+            <th class="${sortCol===6?"sorted":""}" data-s="6">PIX ${arw(6)}</th>
+          </tr></thead>
+          <tbody>
+            ${filtered.length?filtered.map((m,i)=>{
+              const pct=m.pct||"";
+              return`<tr>
+                <td style="color:var(--muted)">${i+1}</td>
+                <td><b>${m.nome||"-"}</b></td>
+                <td><span class="base-tag ${baseClass(m.base)}">${m.base||"-"}</span></td>
+                <td class="num">${fmtN(m.pacotes)}</td>
+                <td class="num">${pct||"-"}</td>
+                <td class="num">${fmt(m.bruto)}</td>
+                <td class="num">${fmt(m.desconto)}</td>
+                <td class="num" style="font-weight:600">${fmt(m.liquido)}</td>
+                <td class="pix">${m.pix||"-"}</td>
+              </tr>`;
+            }).join(""):'<tr><td colspan="9" class="empty">Nenhum motorista encontrado</td></tr>'}
+          </tbody>
+        </table>
+      </div></div>
+    `;
+
+    // event: quinzena tabs
+    root.querySelectorAll(".qtab").forEach(btn=>{
+      btn.onclick=()=>{qAtiva=btn.dataset.q;sortCol=null;sortDir=1;render();};
+    });
+    // event: base filters
+    root.querySelectorAll(".fbtn").forEach(btn=>{
+      btn.onclick=()=>{baseAtiva=btn.dataset.b;render();};
+    });
+    // event: sort
+    root.querySelectorAll("th[data-s]").forEach(th=>{
+      th.onclick=()=>{
+        const c=+th.dataset.s;
+        if(sortCol===c)sortDir*=-1;else{sortCol=c;sortDir=1;}
+        render();
+      };
+    });
+    // event: search
+    const inp=root.querySelector(".search-box input");
+    if(inp)inp.oninput=()=>{busca=inp.value;render();};
+  }
+
+  render();
+})();
 </script>
 </body>
 </html>
