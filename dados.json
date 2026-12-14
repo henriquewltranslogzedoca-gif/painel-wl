@@ -1,0 +1,1604 @@
+{
+  "2026-09-2": {
+    "porMotorista": [
+      {
+        "base": "ESTREITO",
+        "desconto": 218.41,
+        "liquido": 2416.59,
+        "nome": "CALEBE DA SILVA REIS",
+        "pacotes": 1054,
+        "pix": "CPF: 669.844.959-90"
+      },
+      {
+        "base": "ESTREITO",
+        "desconto": 0,
+        "liquido": 490,
+        "nome": "CESAR DIAS RODRIGUES",
+        "pacotes": 196,
+        "pix": "CPF: 098.200.691-81"
+      },
+      {
+        "base": "ESTREITO",
+        "desconto": 40.92,
+        "liquido": 1939.08,
+        "nome": "DEUSIANE ROCHA DA SILVA (JOSÉ ALAN)",
+        "pacotes": 792,
+        "pix": "CPF: 611.489.803-69"
+      },
+      {
+        "base": "ESTREITO",
+        "desconto": 0,
+        "liquido": 1732.5,
+        "nome": "JANDERSON DE SOUSA SILVA",
+        "pacotes": 693,
+        "pix": "CPF: 614.999.473-21"
+      },
+      {
+        "base": "ESTREITO",
+        "desconto": 0,
+        "liquido": 242.5,
+        "nome": "JAQUILEIDE PEREIRA CALVACANTE",
+        "pacotes": 97,
+        "pix": "CPF: 810.408.491-72"
+      },
+      {
+        "base": "ESTREITO",
+        "desconto": 0,
+        "liquido": 2430,
+        "nome": "JEFFERSON GONCALVES OLIVEIRA",
+        "pacotes": 972,
+        "pix": "CPF: 639.998.438-49"
+      },
+      {
+        "base": "ESTREITO",
+        "desconto": 0,
+        "liquido": 1627.5,
+        "nome": "JOSÉ LUIS DE SOUSA GUIMARÃES",
+        "pacotes": 651,
+        "pix": "CELULAR: (99) 98410-1995"
+      },
+      {
+        "base": "ESTREITO",
+        "desconto": 0,
+        "liquido": 572.5,
+        "nome": "KAUAN ALEXANDRE LIMA",
+        "pacotes": 229,
+        "pix": "CPF: 636.403.013-07"
+      },
+      {
+        "base": "ESTREITO",
+        "desconto": 0,
+        "liquido": 485,
+        "nome": "KELEN XAVIER (ANTÔNIO FRANCISCO ARAÚJO FERNANDES)",
+        "pacotes": 194,
+        "pix": "CPF: 005.981.321-04"
+      },
+      {
+        "base": "ESTREITO",
+        "desconto": 0,
+        "liquido": 442.5,
+        "nome": "OSANIRA DA SILVA FRANCA",
+        "pacotes": 177,
+        "pix": "CPF: 841.797.831-34"
+      },
+      {
+        "base": "ESTREITO",
+        "desconto": 0,
+        "liquido": 1617.5,
+        "nome": "VINICIUS PEREIRA DA COSTA",
+        "pacotes": 647,
+        "pix": "CPF: 615.154.333-58"
+      },
+      {
+        "base": "ESTREITO",
+        "desconto": 0,
+        "liquido": 815,
+        "nome": "WHALLEFY ALVES DA SILVA",
+        "pacotes": 326,
+        "pix": "CPF: 058.006.401-81"
+      },
+      {
+        "base": "ESTREITO",
+        "desconto": 0,
+        "liquido": 535,
+        "nome": "YAGO",
+        "pacotes": 214,
+        "pix": "CPF: 621.587.283-02"
+      },
+      {
+        "base": "ZÉ DOCA",
+        "desconto": 0,
+        "liquido": 2038,
+        "nome": "AMARILDO RODRIGUES DE ALMEIDA",
+        "pacotes": 1019,
+        "pix": "CPF: 067.468.733-74"
+      },
+      {
+        "base": "ZÉ DOCA",
+        "desconto": 0,
+        "liquido": 664,
+        "nome": "DIONES LIMA",
+        "pacotes": 332,
+        "pix": "CPF: 081.461.593-70"
+      },
+      {
+        "base": "ZÉ DOCA",
+        "desconto": 0,
+        "liquido": 620,
+        "nome": "EDMILSON RODRIGUES NETO",
+        "pacotes": 310,
+        "pix": "CPF: 077.677.543-08"
+      },
+      {
+        "base": "ZÉ DOCA",
+        "desconto": 0,
+        "liquido": 1968,
+        "nome": "ELCIO OLIVEIRA SANTOS",
+        "pacotes": 984,
+        "pix": "CPF: 612.697.403-42"
+      },
+      {
+        "base": "ZÉ DOCA",
+        "desconto": 168.44,
+        "liquido": 2247.56,
+        "nome": "ELINALDA COSTA DE SOUSA",
+        "pacotes": 1208,
+        "pix": "CPF: 104.445.763-55"
+      },
+      {
+        "base": "ZÉ DOCA",
+        "desconto": 54.89,
+        "liquido": 2685.11,
+        "nome": "GUSTAVO HENRIQUE DE CARVALHO VIEIRA",
+        "pacotes": 1370,
+        "pix": "CPF: 605.578.803-94"
+      },
+      {
+        "base": "ZÉ DOCA",
+        "desconto": 0,
+        "liquido": 1292,
+        "nome": "IVANILDO BARBOSA DOS SANTOS MARTINS",
+        "pacotes": 646,
+        "pix": "CPF: 616.128.973-39"
+      },
+      {
+        "base": "ZÉ DOCA",
+        "desconto": 0,
+        "liquido": 964,
+        "nome": "JORGE PABLO - ROMARIO",
+        "pacotes": 482,
+        "pix": "CPF: 040.333.153-65"
+      },
+      {
+        "base": "ZÉ DOCA",
+        "desconto": 0,
+        "liquido": 1240,
+        "nome": "LUAN DALYSON",
+        "pacotes": 620,
+        "pix": "CPF: 605.060.983-70"
+      },
+      {
+        "base": "ZÉ DOCA",
+        "desconto": 121.86,
+        "liquido": 584.14,
+        "nome": "LUIS HENRIQUE RODRIGUES PINHEIRO",
+        "pacotes": 353,
+        "pix": "CPF: 614.080.703-40"
+      },
+      {
+        "base": "ZÉ DOCA",
+        "desconto": 0,
+        "liquido": 96,
+        "nome": "MARCOS JOAB SILVA DE OLIVEIRA",
+        "pacotes": 48,
+        "pix": "CPF: 012.881.162-50"
+      },
+      {
+        "base": "ZÉ DOCA",
+        "desconto": 47.98,
+        "liquido": 1054.02,
+        "nome": "MATHEUS SANTOS TEIXEIRA",
+        "pacotes": 551,
+        "pix": "CPF: 609.821.723-89"
+      },
+      {
+        "base": "ZÉ DOCA",
+        "desconto": 0,
+        "liquido": 762,
+        "nome": "MURILO MECENAS",
+        "pacotes": 381,
+        "pix": "CPF: 086.441.483-89"
+      },
+      {
+        "base": "ZÉ DOCA",
+        "desconto": 0,
+        "liquido": 1645,
+        "nome": "NEWSLIR JHUNNOR",
+        "pacotes": 658,
+        "pix": "TELEFONE: (98) 98444-9573"
+      },
+      {
+        "base": "ZÉ DOCA",
+        "desconto": 42.5,
+        "liquido": 1677.5,
+        "nome": "RAIMUNDO NONATO SANTANA",
+        "pacotes": 860,
+        "pix": "CPF: 612.680.303-50"
+      },
+      {
+        "base": "ZÉ DOCA",
+        "desconto": 0,
+        "liquido": 1972,
+        "nome": "VINICIUS LAEL RIBEIRO CRUZ",
+        "pacotes": 986,
+        "pix": "CPF: 620.104.713-18"
+      },
+      {
+        "base": "ZÉ DOCA",
+        "desconto": 0,
+        "liquido": 1957.5,
+        "nome": "VINÍCIUS DE ARAÚJO SILVA",
+        "pacotes": 870,
+        "pix": "CPF: 064.193.003-80"
+      },
+      {
+        "base": "ZÉ DOCA",
+        "desconto": 0,
+        "liquido": 1190,
+        "nome": "WELLINGTON BARBOSA DE COSTA ALBUQUERQUE",
+        "pacotes": 595,
+        "pix": "CPF: 009.184.762-16"
+      },
+      {
+        "base": "ZÉ DOCA",
+        "desconto": 0,
+        "liquido": 690,
+        "nome": "WELLISON DE OLIVEIRA",
+        "pacotes": 345,
+        "pix": "CPF: 612.448.433-18"
+      },
+      {
+        "base": "ZÉ DOCA",
+        "desconto": 0,
+        "liquido": 700,
+        "nome": "WESLEY DE OLIVEIRA BASTISTA",
+        "pacotes": 350,
+        "pix": "CPF: 632.910.843-90"
+      },
+      {
+        "base": "ZÉ DOCA",
+        "desconto": 0,
+        "liquido": 1936,
+        "nome": "WILKENS GOMES",
+        "pacotes": 968,
+        "pix": "CPF: 607.596.593-97"
+      }
+    ]
+  },
+  "2026-10-1": {
+    "porMotorista": [
+      {
+        "base": "ESTREITO",
+        "desconto": 0,
+        "liquido": 2197.5,
+        "nome": "CALEBE DA SILVA REIS",
+        "pacotes": 879,
+        "pix": "CELULAR: (66) 98449-5990"
+      },
+      {
+        "base": "ESTREITO",
+        "desconto": 0,
+        "liquido": 395,
+        "nome": "CESAR DIAS RODRIGUES",
+        "pacotes": 158,
+        "pix": "CPF: 098.200.691-81"
+      },
+      {
+        "base": "ESTREITO",
+        "desconto": 39.72,
+        "liquido": 1637.78,
+        "nome": "DEUSIANE ROCHA DA SILVA (JOSÉ ALAN)",
+        "pacotes": 671,
+        "pix": "CPF: 611.489.803-69"
+      },
+      {
+        "base": "ESTREITO",
+        "desconto": 0,
+        "liquido": 295,
+        "nome": "FRANCISCO MICHAEL DE LIMA VIEIRA",
+        "pacotes": 118,
+        "pix": ""
+      },
+      {
+        "base": "ESTREITO",
+        "desconto": 0,
+        "liquido": 1420,
+        "nome": "JANDERSON DE SOUSA SILVA",
+        "pacotes": 568,
+        "pix": "CPF: 614.999.473-21"
+      },
+      {
+        "base": "ESTREITO",
+        "desconto": 235.26,
+        "liquido": -47.76,
+        "nome": "JAQUILEIDE PEREIRA CALVACANTE",
+        "pacotes": 75,
+        "pix": "CPF: 810.408.491-72"
+      },
+      {
+        "base": "ESTREITO",
+        "desconto": 33.9,
+        "liquido": 2016.1,
+        "nome": "JEFFERSON GONCALVES OLIVEIRA",
+        "pacotes": 820,
+        "pix": "CELULAR: (63) 99984-3849"
+      },
+      {
+        "base": "ESTREITO",
+        "desconto": 0,
+        "liquido": 1507.5,
+        "nome": "JOSÉ LUIS DE SOUSA GUIMARÃES",
+        "pacotes": 603,
+        "pix": "CELULAR: (99) 98410-1995"
+      },
+      {
+        "base": "ESTREITO",
+        "desconto": 93.87,
+        "liquido": 298.63,
+        "nome": "KAUAN ALEXANDRE LIMA",
+        "pacotes": 157,
+        "pix": "CPF: 636.403.013-07"
+      },
+      {
+        "base": "ESTREITO",
+        "desconto": 0,
+        "liquido": 465,
+        "nome": "KELEN XAVIER (ANTÔNIO FRANCISCO ARAÚJO FERNANDES)",
+        "pacotes": 186,
+        "pix": "CPF: 005.981.321-04"
+      },
+      {
+        "base": "ESTREITO",
+        "desconto": 0,
+        "liquido": 420,
+        "nome": "OSANIRA DA SILVA FRANCA",
+        "pacotes": 168,
+        "pix": "CPF: 841.797.831-34"
+      },
+      {
+        "base": "ESTREITO",
+        "desconto": 0,
+        "liquido": 1447.5,
+        "nome": "VINICIUS PEREIRA DA COSTA",
+        "pacotes": 579,
+        "pix": "CPF: 615.154.333-58"
+      },
+      {
+        "base": "ESTREITO",
+        "desconto": 8.72,
+        "liquido": 643.78,
+        "nome": "WHALLEFY ALVES DA SILVA",
+        "pacotes": 261,
+        "pix": "CPF: 058.006.401-81"
+      },
+      {
+        "base": "ESTREITO",
+        "desconto": 0,
+        "liquido": 240,
+        "nome": "YAGO",
+        "pacotes": 96,
+        "pix": "CPF: 621.587.283-02"
+      },
+      {
+        "base": "ZÉ DOCA",
+        "desconto": 0,
+        "liquido": 2140,
+        "nome": "AMARILDO RODRIGUES DE ALMEIDA",
+        "pacotes": 1070,
+        "pix": "CPF: 067.468.733-74"
+      },
+      {
+        "base": "ZÉ DOCA",
+        "desconto": 0,
+        "liquido": 730,
+        "nome": "DIONES LIMA",
+        "pacotes": 365,
+        "pix": "CPF: 081.461.593-70"
+      },
+      {
+        "base": "ZÉ DOCA",
+        "desconto": 0,
+        "liquido": 902,
+        "nome": "EDMILSON RODRIGUES NETO",
+        "pacotes": 451,
+        "pix": "CPF: 077.677.543-08"
+      },
+      {
+        "base": "ZÉ DOCA",
+        "desconto": 0,
+        "liquido": 1704,
+        "nome": "ELCIO OLIVEIRA SANTOS",
+        "pacotes": 852,
+        "pix": "CPF: 612.697.403-42"
+      },
+      {
+        "base": "ZÉ DOCA",
+        "desconto": 0,
+        "liquido": 2124,
+        "nome": "ELINALDA COSTA DE SOUSA",
+        "pacotes": 1062,
+        "pix": "CPF: 104.445.763-55"
+      },
+      {
+        "base": "ZÉ DOCA",
+        "desconto": 0,
+        "liquido": 2716,
+        "nome": "GUSTAVO HENRIQUE DE CARVALHO VIEIRA",
+        "pacotes": 1358,
+        "pix": "CPF: 605.578.803-94"
+      },
+      {
+        "base": "ZÉ DOCA",
+        "desconto": 0,
+        "liquido": 1586,
+        "nome": "IVANILDO BARBOSA DOS SANTOS MARTINS",
+        "pacotes": 793,
+        "pix": "CPF: 616.128.973-39"
+      },
+      {
+        "base": "ZÉ DOCA",
+        "desconto": 0,
+        "liquido": 742,
+        "nome": "JORGE PABLO - ROMARIO",
+        "pacotes": 371,
+        "pix": "CPF: 040.333.153-65"
+      },
+      {
+        "base": "ZÉ DOCA",
+        "desconto": 0,
+        "liquido": 796,
+        "nome": "LUAN DALYSON",
+        "pacotes": 398,
+        "pix": "CPF: 605.060.983-70"
+      },
+      {
+        "base": "ZÉ DOCA",
+        "desconto": 0,
+        "liquido": 840,
+        "nome": "LUIS EDUARDO RODRIGUES PINHEIRO",
+        "pacotes": 420,
+        "pix": "CPF: 614.080.703-40"
+      },
+      {
+        "base": "ZÉ DOCA",
+        "desconto": 48.69,
+        "liquido": 1313.31,
+        "nome": "MATHEUS SANTOS TEIXEIRA",
+        "pacotes": 681,
+        "pix": "CPF: 609.821.723-89"
+      },
+      {
+        "base": "ZÉ DOCA",
+        "desconto": 0,
+        "liquido": 732,
+        "nome": "MURILO MECENAS",
+        "pacotes": 366,
+        "pix": "CPF: 086.441.483-89"
+      },
+      {
+        "base": "ZÉ DOCA",
+        "desconto": 0,
+        "liquido": 967.5,
+        "nome": "NEWSLIR JHUNNOR",
+        "pacotes": 387,
+        "pix": "CPF: 035.017.932-86"
+      },
+      {
+        "base": "ZÉ DOCA",
+        "desconto": 0,
+        "liquido": 126,
+        "nome": "RAIMUNDA NONATA DE SOUSA FILHA OLIVEIRA",
+        "pacotes": 63,
+        "pix": "CPF: 053.901.563-66"
+      },
+      {
+        "base": "ZÉ DOCA",
+        "desconto": 0,
+        "liquido": 1226,
+        "nome": "RAIMUNDO NONATO SANTANA",
+        "pacotes": 613,
+        "pix": "CPF: 612.680.303-50"
+      },
+      {
+        "base": "ZÉ DOCA",
+        "desconto": 0,
+        "liquido": 1164,
+        "nome": "RAYLLY NUNES ALMEIDA",
+        "pacotes": 582,
+        "pix": "CELULAR: (98) 98444-9573"
+      },
+      {
+        "base": "ZÉ DOCA",
+        "desconto": 0,
+        "liquido": 1806,
+        "nome": "VINICIUS LAEL RIBEIRO CRUZ",
+        "pacotes": 903,
+        "pix": "CPF: 620.104.713-18"
+      },
+      {
+        "base": "ZÉ DOCA",
+        "desconto": 39.99,
+        "liquido": 1931.01,
+        "nome": "VINÍCIUS DE ARAÚJO SILVA",
+        "pacotes": 876,
+        "pix": "CPF: 064.193.003-80"
+      },
+      {
+        "base": "ZÉ DOCA",
+        "desconto": 0,
+        "liquido": 1822,
+        "nome": "WELLINGTON BARBOSA DE COSTA ALBUQUERQUE",
+        "pacotes": 911,
+        "pix": "CPF: 009.184.762-16"
+      },
+      {
+        "base": "ZÉ DOCA",
+        "desconto": 0,
+        "liquido": 1044,
+        "nome": "WELLISON DE OLIVEIRA",
+        "pacotes": 522,
+        "pix": "CPF: 612.448.433-18"
+      },
+      {
+        "base": "ZÉ DOCA",
+        "desconto": 0,
+        "liquido": 178,
+        "nome": "WESLEY DE OLIVEIRA BASTISTA",
+        "pacotes": 89,
+        "pix": "CPF: 632.910.843-90"
+      },
+      {
+        "base": "ZÉ DOCA",
+        "desconto": 0,
+        "liquido": 2234,
+        "nome": "WILKENS GOMES",
+        "pacotes": 1117,
+        "pix": "CPF: 607.596.593-97"
+      }
+    ]
+  },
+  "2026-10-2": {
+    "porMotorista": [
+      {
+        "nome": "CALEBE DA SILVA REIS",
+        "base": "ESTREITO",
+        "pacotes": 1264,
+        "desconto": 0,
+        "liquido": 3160,
+        "pix": "CELULAR: (66) 98449-5990"
+      },
+      {
+        "nome": "CESAR DIAS RODRIGUES",
+        "base": "ESTREITO",
+        "pacotes": 156,
+        "desconto": 0,
+        "liquido": 390,
+        "pix": "CPF: 098.200.691-81"
+      },
+      {
+        "nome": "DEUSIANE ROCHA DA SILVA (JOSÉ ALAN)",
+        "base": "ESTREITO",
+        "pacotes": 788,
+        "desconto": 0,
+        "liquido": 1970,
+        "pix": "CPF: 611.489.803-69"
+      },
+      {
+        "nome": "FRANCISCO MICHAEL DE LIMA VIEIRA",
+        "base": "ESTREITO",
+        "pacotes": 46,
+        "desconto": 0,
+        "liquido": 115,
+        "pix": "CPF: 084.414.963-23"
+      },
+      {
+        "nome": "JANDERSON DE SOUSA SILVA",
+        "base": "ESTREITO",
+        "pacotes": 657,
+        "desconto": 0,
+        "liquido": 1642.5,
+        "pix": "CPF: 614.999.473-21"
+      },
+      {
+        "nome": "JAQUILEIDE PEREIRA CALVACANTE",
+        "base": "ESTREITO",
+        "pacotes": 101,
+        "desconto": 0,
+        "liquido": 252.5,
+        "pix": "CPF: 810.408.491-72"
+      },
+      {
+        "nome": "JEFFERSON GONCALVES OLIVEIRA",
+        "base": "ESTREITO",
+        "pacotes": 1019,
+        "desconto": 0,
+        "liquido": 2547.5,
+        "pix": "CELULAR: (63) 99984-3849"
+      },
+      {
+        "nome": "JOSÉ LUIS DE SOUSA GUIMARÃES",
+        "base": "ESTREITO",
+        "pacotes": 943,
+        "desconto": 0,
+        "liquido": 2357.5,
+        "pix": "CELULAR: (99) 98410-1995"
+      },
+      {
+        "nome": "KAUAN ALEXANDRE LIMA",
+        "base": "ESTREITO",
+        "pacotes": 91,
+        "desconto": 0,
+        "liquido": 227.5,
+        "pix": "CPF: 636.403.013-07"
+      },
+      {
+        "nome": "KELEN XAVIER (ANTÔNIO FRANCISCO ARAÚJO FERNANDES)",
+        "base": "ESTREITO",
+        "pacotes": 273,
+        "desconto": 0,
+        "liquido": 682.5,
+        "pix": "CPF: 005.981.321-04"
+      },
+      {
+        "nome": "OSANIRA DA SILVA FRANCA",
+        "base": "ESTREITO",
+        "pacotes": 223,
+        "desconto": 0,
+        "liquido": 557.5,
+        "pix": "CPF: 841.797.831-34"
+      },
+      {
+        "nome": "VINICIUS PEREIRA DA COSTA",
+        "base": "ESTREITO",
+        "pacotes": 803,
+        "desconto": 0,
+        "liquido": 2007.5,
+        "pix": "CPF: 615.154.333-58"
+      },
+      {
+        "nome": "WHALLEFY ALVES DA SILVA",
+        "base": "ESTREITO",
+        "pacotes": 301,
+        "desconto": 0,
+        "liquido": 752.5,
+        "pix": "CPF: 058.006.401-81"
+      },
+      {
+        "nome": "YAGO",
+        "base": "ESTREITO",
+        "pacotes": 130,
+        "desconto": 0,
+        "liquido": 325,
+        "pix": "CPF: 621.587.283-02"
+      },
+      {
+        "nome": "AMARILDO RODRIGUES DE ALMEIDA",
+        "base": "ZÉ DOCA",
+        "pacotes": 1649,
+        "desconto": 0,
+        "liquido": 3298,
+        "pix": "CPF: 067.468.733-74"
+      },
+      {
+        "nome": "GILVANIR (DAVID DA SILVA PACHECO)",
+        "base": "ZÉ DOCA",
+        "pacotes": 448,
+        "desconto": 0,
+        "liquido": 896,
+        "pix": "63065277379",
+        "pixTipo": "CPF"
+      },
+      {
+        "nome": "DIONES LIMA",
+        "base": "ZÉ DOCA",
+        "pacotes": 362,
+        "desconto": 44.99,
+        "liquido": 679.01,
+        "pix": "CPF: 081.461.593-70"
+      },
+      {
+        "nome": "EDMILSON RODRIGUES NETO",
+        "base": "ZÉ DOCA",
+        "pacotes": 356,
+        "desconto": 0,
+        "liquido": 712,
+        "pix": "CPF: 077.677.543-08"
+      },
+      {
+        "nome": "ELCIO OLIVEIRA SANTOS",
+        "base": "ZÉ DOCA",
+        "pacotes": 843,
+        "desconto": 79.9,
+        "liquido": 1606.1,
+        "pix": "CPF: 612.697.403-42"
+      },
+      {
+        "nome": "ELINALDA COSTA DE SOUSA",
+        "base": "ZÉ DOCA",
+        "pacotes": 1357,
+        "desconto": 0,
+        "liquido": 2714,
+        "pix": "CPF: 104.445.763-55"
+      },
+      {
+        "nome": "GELVANIR SILVA E SILVA",
+        "base": "ZÉ DOCA",
+        "pacotes": 448,
+        "desconto": 0,
+        "liquido": 896,
+        "pix": "CPF: 630.652.773-79"
+      },
+      {
+        "nome": "GUSTAVO HENRIQUE DE CARVALHO VIEIRA",
+        "base": "ZÉ DOCA",
+        "pacotes": 1105,
+        "desconto": 717.94,
+        "liquido": 1492.06,
+        "pix": "CPF: 605.578.803-94"
+      },
+      {
+        "nome": "IVANILDO BARBOSA DOS SANTOS MARTINS",
+        "base": "ZÉ DOCA",
+        "pacotes": 861,
+        "desconto": 0,
+        "liquido": 1722,
+        "pix": "CPF: 616.128.973-39"
+      },
+      {
+        "nome": "LUAN DALYSON",
+        "base": "ZÉ DOCA",
+        "pacotes": 737,
+        "desconto": 0,
+        "liquido": 1474,
+        "pix": "CPF: 605.060.983-70"
+      },
+      {
+        "nome": "LUIS EDUARDO RODRIGUES PINHEIRO",
+        "base": "ZÉ DOCA",
+        "pacotes": 437,
+        "desconto": 109.99,
+        "liquido": 764.01,
+        "pix": "CPF: 614.080.703-40"
+      },
+      {
+        "nome": "MATHEUS SANTOS TEIXEIRA",
+        "base": "ZÉ DOCA",
+        "pacotes": 806,
+        "desconto": 153.87,
+        "liquido": 1458.13,
+        "pix": "CPF: 609.821.723-89"
+      },
+      {
+        "nome": "MURILO MECENAS",
+        "base": "ZÉ DOCA",
+        "pacotes": 325,
+        "desconto": 0,
+        "liquido": 650,
+        "pix": "CPF: 086.441.483-89"
+      },
+      {
+        "nome": "NEWSLIR JHUNNOR",
+        "base": "ZÉ DOCA",
+        "pacotes": 86,
+        "desconto": 0,
+        "liquido": 215,
+        "pix": "CPF: 035.017.932-86"
+      },
+      {
+        "nome": "RAIMUNDA NONATA DE SOUSA FILHA OLIVEIRA",
+        "base": "ZÉ DOCA",
+        "pacotes": 689,
+        "desconto": 451.98,
+        "liquido": 926.02,
+        "pix": "CPF: 053.901.563-66"
+      },
+      {
+        "nome": "RAIMUNDO NONATO SANTANA",
+        "base": "ZÉ DOCA",
+        "pacotes": 661,
+        "desconto": 59.96,
+        "liquido": 1262.04,
+        "pix": "CPF: 612.680.303-50"
+      },
+      {
+        "nome": "VINICIUS LAEL RIBEIRO CRUZ",
+        "base": "ZÉ DOCA",
+        "pacotes": 1423,
+        "desconto": 0,
+        "liquido": 2846,
+        "pix": "CPF: 620.104.713-18"
+      },
+      {
+        "nome": "VINÍCIUS DE ARAÚJO SILVA",
+        "base": "ZÉ DOCA",
+        "pacotes": 1019,
+        "desconto": 14,
+        "liquido": 2278.75,
+        "pix": "CPF: 064.193.003-80"
+      },
+      {
+        "nome": "WELLINGTON BARBOSA DE COSTA ALBUQUERQUE",
+        "base": "ZÉ DOCA",
+        "pacotes": 1106,
+        "desconto": 0,
+        "liquido": 2212,
+        "pix": "CPF: 009.184.762-16"
+      },
+      {
+        "nome": "WELLISON DE OLIVEIRA",
+        "base": "ZÉ DOCA",
+        "pacotes": 551,
+        "desconto": 0,
+        "liquido": 1102,
+        "pix": "CPF: 612.448.433-18"
+      },
+      {
+        "nome": "WESLEY DE OLIVEIRA BASTISTA",
+        "base": "ZÉ DOCA",
+        "pacotes": 317,
+        "desconto": 0,
+        "liquido": 634,
+        "pix": "CPF: 632.910.843-90"
+      },
+      {
+        "nome": "WESLEY LOPES PIMENTA",
+        "base": "ZÉ DOCA",
+        "pacotes": 951,
+        "desconto": 0,
+        "liquido": 1902,
+        "pix": "CPF: 625.462.243-28"
+      },
+      {
+        "nome": "WILKENS GOMES",
+        "base": "ZÉ DOCA",
+        "pacotes": 1195,
+        "desconto": 0,
+        "liquido": 2390,
+        "pix": "CPF: 607.596.593-97"
+      }
+    ]
+  },
+  "2026-11-1": {
+    "porMotorista": [
+      {
+        "nome": "CALEBE DA SILVA REIS",
+        "base": "ESTREITO",
+        "pacotes": 937,
+        "desconto": 22.42,
+        "liquido": 2320.08,
+        "pix": "CELULAR: (66) 98449-5990"
+      },
+      {
+        "nome": "CESAR DIAS RODRIGUES",
+        "base": "ESTREITO",
+        "pacotes": 143,
+        "desconto": 0,
+        "liquido": 357.5,
+        "pix": "CPF: 098.200.691-81"
+      },
+      {
+        "nome": "DEUSIANE ROCHA DA SILVA (JOSÉ ALAN)",
+        "base": "ESTREITO",
+        "pacotes": 704,
+        "desconto": 0,
+        "liquido": 1760,
+        "pix": "CPF: 611.489.803-69"
+      },
+      {
+        "nome": "FRANCISCO MICHAEL DE LIMA VIEIRA",
+        "base": "ESTREITO",
+        "pacotes": 181,
+        "desconto": 0,
+        "liquido": 452.5,
+        "pix": "CPF: 084.414.963-23"
+      },
+      {
+        "nome": "JANDERSON DE SOUSA SILVA",
+        "base": "ESTREITO",
+        "pacotes": 651,
+        "desconto": 0,
+        "liquido": 1627.5,
+        "pix": "CPF: 614.999.473-21"
+      },
+      {
+        "nome": "JAQUILEIDE PEREIRA CALVACANTE",
+        "base": "ESTREITO",
+        "pacotes": 68,
+        "desconto": 0,
+        "liquido": 170,
+        "pix": "CPF: 810.408.491-72"
+      },
+      {
+        "nome": "JEFFERSON GONCALVES OLIVEIRA",
+        "base": "ESTREITO",
+        "pacotes": 1062,
+        "desconto": 0,
+        "liquido": 2655,
+        "pix": "CELULAR: (63) 99984-3849"
+      },
+      {
+        "nome": "JOSÉ LUIS DE SOUSA GUIMARÃES",
+        "base": "ESTREITO",
+        "pacotes": 777,
+        "desconto": 0,
+        "liquido": 1942.5,
+        "pix": "CELULAR: (99) 98410-1995"
+      },
+      {
+        "nome": "KAUAN ALEXANDRE LIMA",
+        "base": "ESTREITO",
+        "pacotes": 123,
+        "desconto": 0,
+        "liquido": 307.5,
+        "pix": "CPF: 636.403.013-07"
+      },
+      {
+        "nome": "KELEN XAVIER (ANTÔNIO FRANCISCO ARAÚJO FERNANDES)",
+        "base": "ESTREITO",
+        "pacotes": 180,
+        "desconto": 0,
+        "liquido": 450,
+        "pix": "CPF: 005.981.321-04"
+      },
+      {
+        "nome": "OSANIRA DA SILVA FRANCA",
+        "base": "ESTREITO",
+        "pacotes": 203,
+        "desconto": 0,
+        "liquido": 507.5,
+        "pix": "CPF: 841.797.831-34"
+      },
+      {
+        "nome": "VINICIUS PEREIRA DA COSTA",
+        "base": "ESTREITO",
+        "pacotes": 610,
+        "desconto": 0,
+        "liquido": 1525,
+        "pix": "CPF: 615.154.333-58"
+      },
+      {
+        "nome": "WHALLEFY ALVES DA SILVA",
+        "base": "ESTREITO",
+        "pacotes": 317,
+        "desconto": 0,
+        "liquido": 792.5,
+        "pix": "CPF: 058.006.401-81"
+      },
+      {
+        "nome": "YAGO",
+        "base": "ESTREITO",
+        "pacotes": 306,
+        "desconto": 0,
+        "liquido": 765,
+        "pix": "CPF: 621.587.283-02"
+      },
+      {
+        "nome": "AMARILDO RODRIGUES DE ALMEIDA",
+        "base": "ZÉ DOCA",
+        "pacotes": 1551,
+        "desconto": 0,
+        "liquido": 3102,
+        "pix": "CPF: 067.468.733-74"
+      },
+      {
+        "nome": "BERISLANDIA DE OLIVEIRA FERREIRA (WESLEY)",
+        "base": "ZÉ DOCA",
+        "pacotes": 537,
+        "desconto": 0,
+        "liquido": 1074,
+        "pix": "63291084390",
+        "pixTipo": "CPF"
+      },
+      {
+        "nome": "GILVANIR (DAVID DA SILVA PACHECO)",
+        "base": "ZÉ DOCA",
+        "pacotes": 759,
+        "desconto": 0,
+        "liquido": 1518,
+        "pix": "63065277379",
+        "pixTipo": "CPF"
+      },
+      {
+        "nome": "DIONES LIMA",
+        "base": "ZÉ DOCA",
+        "pacotes": 447,
+        "desconto": 0,
+        "liquido": 894,
+        "pix": "CPF: 081.461.593-70"
+      },
+      {
+        "nome": "EDMILSON RODRIGUES NETO",
+        "base": "ZÉ DOCA",
+        "pacotes": 300,
+        "desconto": 0,
+        "liquido": 600,
+        "pix": "CPF: 077.677.543-08"
+      },
+      {
+        "nome": "ELCIO OLIVEIRA SANTOS",
+        "base": "ZÉ DOCA",
+        "pacotes": 869,
+        "desconto": 0,
+        "liquido": 1738,
+        "pix": "CPF: 612.697.403-42"
+      },
+      {
+        "nome": "ELINALDA COSTA DE SOUSA",
+        "base": "ZÉ DOCA",
+        "pacotes": 1254,
+        "desconto": 51.99,
+        "liquido": 2456.01,
+        "pix": "CPF: 104.445.763-55"
+      },
+      {
+        "nome": "GELVANIR SILVA E SILVA",
+        "base": "ZÉ DOCA",
+        "pacotes": 759,
+        "desconto": 0,
+        "liquido": 1518,
+        "pix": "CPF: 630.652.773-79"
+      },
+      {
+        "nome": "GUSTAVO HENRIQUE DE CARVALHO VIEIRA",
+        "base": "ZÉ DOCA",
+        "pacotes": 1337,
+        "desconto": 53.99,
+        "liquido": 2620.01,
+        "pix": "CPF: 605.578.803-94"
+      },
+      {
+        "nome": "IVANILDO BARBOSA DOS SANTOS MARTINS",
+        "base": "ZÉ DOCA",
+        "pacotes": 912,
+        "desconto": 0,
+        "liquido": 1824,
+        "pix": "CPF: 616.128.973-39"
+      },
+      {
+        "nome": "JOÃO PEDRO LOPES PIMENTA",
+        "base": "ZÉ DOCA",
+        "pacotes": 298,
+        "desconto": 0,
+        "liquido": 596,
+        "pix": "CPF: 035.017.932-86"
+      },
+      {
+        "nome": "LUAN DALYSON",
+        "base": "ZÉ DOCA",
+        "pacotes": 645,
+        "desconto": 0,
+        "liquido": 1290,
+        "pix": "CPF: 605.060.983-70"
+      },
+      {
+        "nome": "LUIS EDUARDO RODRIGUES PINHEIRO",
+        "base": "ZÉ DOCA",
+        "pacotes": 432,
+        "desconto": 59.42,
+        "liquido": 804.58,
+        "pix": "CPF: 614.080.703-40"
+      },
+      {
+        "nome": "MARCOS JOAB SILVA DE OLIVEIRA",
+        "base": "ZÉ DOCA",
+        "pacotes": 276,
+        "desconto": 0,
+        "liquido": 552,
+        "pix": "CPF: 012.881.162-50"
+      },
+      {
+        "nome": "MATHEUS SANTOS TEIXEIRA",
+        "base": "ZÉ DOCA",
+        "pacotes": 669,
+        "desconto": 29.99,
+        "liquido": 1308.01,
+        "pix": "CPF: 609.821.723-89"
+      },
+      {
+        "nome": "MURILO MECENAS",
+        "base": "ZÉ DOCA",
+        "pacotes": 360,
+        "desconto": 0,
+        "liquido": 720,
+        "pix": "CPF: 086.441.483-89"
+      },
+      {
+        "nome": "NEWSLIR JHUNNOR",
+        "base": "ZÉ DOCA",
+        "pacotes": 654,
+        "desconto": 0,
+        "liquido": 1635,
+        "pix": "CPF: 035.017.932-86"
+      },
+      {
+        "nome": "RAIMUNDA NONATA DE SOUSA FILHA OLIVEIRA",
+        "base": "ZÉ DOCA",
+        "pacotes": 1,
+        "desconto": 65.87,
+        "liquido": -63.87,
+        "pix": "CPF: 053.901.563-66"
+      },
+      {
+        "nome": "RAIMUNDO NONATO SANTANA",
+        "base": "ZÉ DOCA",
+        "pacotes": 655,
+        "desconto": 0,
+        "liquido": 1310,
+        "pix": "CPF: 612.680.303-50"
+      },
+      {
+        "nome": "VINICIUS LAEL RIBEIRO CRUZ",
+        "base": "ZÉ DOCA",
+        "pacotes": 429,
+        "desconto": 11.7,
+        "liquido": 846.3,
+        "pix": "CPF: 620.104.713-18"
+      },
+      {
+        "nome": "VINÍCIUS DE ARAÚJO SILVA",
+        "base": "ZÉ DOCA",
+        "pacotes": 752,
+        "desconto": 25.99,
+        "liquido": 1666.01,
+        "pix": "CPF: 064.193.003-80"
+      },
+      {
+        "nome": "WELLINGTON BARBOSA DE COSTA ALBUQUERQUE",
+        "base": "ZÉ DOCA",
+        "pacotes": 742,
+        "desconto": 0,
+        "liquido": 1484,
+        "pix": "CPF: 009.184.762-16"
+      },
+      {
+        "nome": "WELLISON DE OLIVEIRA",
+        "base": "ZÉ DOCA",
+        "pacotes": 534,
+        "desconto": 0,
+        "liquido": 1068,
+        "pix": "CPF: 612.448.433-18"
+      },
+      {
+        "nome": "WESLEY DE OLIVEIRA BASTISTA",
+        "base": "ZÉ DOCA",
+        "pacotes": 535,
+        "desconto": 0,
+        "liquido": 1070,
+        "pix": "CPF: 632.910.843-90"
+      },
+      {
+        "nome": "WESLEY LOPES PIMENTA",
+        "base": "ZÉ DOCA",
+        "pacotes": 651,
+        "desconto": 0,
+        "liquido": 1302,
+        "pix": "CPF: 625.462.243-28"
+      },
+      {
+        "nome": "WILKENS GOMES",
+        "base": "ZÉ DOCA",
+        "pacotes": 3,
+        "desconto": 0,
+        "liquido": 6,
+        "pix": "CPF: 607.596.593-97"
+      },
+      {
+        "nome": "WILSON JUSTO LIMA",
+        "base": "ZÉ DOCA",
+        "pacotes": 1159,
+        "desconto": 0,
+        "liquido": 2318,
+        "pix": "83246061300",
+        "pixTipo": "CPF"
+      }
+    ]
+  },
+  "2026-11-2": {
+    "porMotorista": [
+      {
+        "nome": "CALEBE DA SILVA REIS",
+        "base": "ESTREITO",
+        "pacotes": 1000,
+        "desconto": 0,
+        "liquido": 2500,
+        "pix": "CELULAR: (66) 98449-5990",
+        "pct": 1000,
+        "bruto": 2500.0
+      },
+      {
+        "nome": "CESAR DIAS RODRIGUES",
+        "base": "ESTREITO",
+        "pacotes": 176,
+        "desconto": 0,
+        "liquido": 440,
+        "pix": "CPF: 098.200.691-81",
+        "pct": 176,
+        "bruto": 440.0
+      },
+      {
+        "nome": "DEUSIANE ROCHA DA SILVA (JOSÉ ALAN)",
+        "base": "ESTREITO",
+        "pacotes": 902,
+        "desconto": 0,
+        "liquido": 2255,
+        "pix": "CPF: 611.489.803-69",
+        "pct": 902,
+        "bruto": 2255.0
+      },
+      {
+        "nome": "FRANCISCO MICHAEL DE LIMA VIEIRA",
+        "base": "ESTREITO",
+        "pacotes": 134,
+        "desconto": 0,
+        "liquido": 335,
+        "pix": "CPF: 084.414.963-23",
+        "pct": 134,
+        "bruto": 335.0
+      },
+      {
+        "nome": "JANDERSON DE SOUSA SILVA",
+        "base": "ESTREITO",
+        "pacotes": 665,
+        "desconto": 0,
+        "liquido": 1662.5,
+        "pix": "CPF: 614.999.473-21",
+        "pct": 665,
+        "bruto": 1662.5
+      },
+      {
+        "nome": "JAQUILEIDE PEREIRA CALVACANTE",
+        "base": "ESTREITO",
+        "pacotes": 83,
+        "desconto": 0,
+        "liquido": 207.5,
+        "pix": "CPF: 810.408.491-72",
+        "pct": 83,
+        "bruto": 207.5
+      },
+      {
+        "nome": "JEFFERSON GONCALVES OLIVEIRA",
+        "base": "ESTREITO",
+        "pacotes": 1078,
+        "desconto": 0,
+        "liquido": 2695,
+        "pix": "CELULAR: (63) 99984-3849",
+        "pct": 1078,
+        "bruto": 2695.0
+      },
+      {
+        "nome": "JOSÉ LUIS DE SOUSA GUIMARÃES",
+        "base": "ESTREITO",
+        "pacotes": 778,
+        "desconto": 0,
+        "liquido": 1945,
+        "pix": "CELULAR: (99) 98410-1995",
+        "pct": 778,
+        "bruto": 1945.0
+      },
+      {
+        "nome": "KAUAN ALEXANDRE LIMA",
+        "base": "ESTREITO",
+        "pacotes": 276,
+        "desconto": 0,
+        "liquido": 690,
+        "pix": "CPF: 636.403.013-07",
+        "pct": 276,
+        "bruto": 690.0
+      },
+      {
+        "nome": "KELEN XAVIER (ANTÔNIO FRANCISCO ARAÚJO FERNANDES)",
+        "base": "ESTREITO",
+        "pacotes": 222,
+        "desconto": 0,
+        "liquido": 555,
+        "pix": "CPF: 005.981.321-04",
+        "pct": 222,
+        "bruto": 555.0
+      },
+      {
+        "nome": "OSANIRA DA SILVA FRANCA",
+        "base": "ESTREITO",
+        "pacotes": 239,
+        "desconto": 0,
+        "liquido": 597.5,
+        "pix": "CPF: 841.797.831-34",
+        "pct": 239,
+        "bruto": 597.5
+      },
+      {
+        "nome": "VINICIUS PEREIRA DA COSTA",
+        "base": "ESTREITO",
+        "pacotes": 775,
+        "desconto": 0,
+        "liquido": 1937.5,
+        "pix": "CPF: 615.154.333-58",
+        "pct": 775,
+        "bruto": 1937.5
+      },
+      {
+        "nome": "WHALLEFY ALVES DA SILVA",
+        "base": "ESTREITO",
+        "pacotes": 332,
+        "desconto": 0,
+        "liquido": 830,
+        "pix": "CPF: 058.006.401-81",
+        "pct": 332,
+        "bruto": 830.0
+      },
+      {
+        "nome": "YAGO",
+        "base": "ESTREITO",
+        "pacotes": 355,
+        "desconto": 0,
+        "liquido": 887.5,
+        "pix": "CPF: 621.587.283-02",
+        "pct": 355,
+        "bruto": 887.5
+      },
+      {
+        "nome": "AMARILDO RODRIGUES DE ALMEIDA",
+        "base": "ZÉ DOCA",
+        "pacotes": 1690,
+        "desconto": 0,
+        "liquido": 3380,
+        "pix": "CPF: 067.468.733-74",
+        "pct": 1690,
+        "bruto": 3380.0
+      },
+      {
+        "nome": "BERISLANDIA DE OLIVEIRA FERREIRA (WESLEY)",
+        "base": "ZÉ DOCA",
+        "pacotes": 414,
+        "desconto": 0,
+        "liquido": 828,
+        "pix": "63291084390",
+        "pct": 414,
+        "bruto": 828.0,
+        "pixTipo": "CPF"
+      },
+      {
+        "nome": "GILVANIR (DAVID DA SILVA PACHECO)",
+        "base": "ZÉ DOCA",
+        "pacotes": 762,
+        "desconto": 0,
+        "liquido": 1524,
+        "pix": "63065277379",
+        "pct": 762,
+        "bruto": 1524.0,
+        "pixTipo": "CPF"
+      },
+      {
+        "nome": "DIONES LIMA",
+        "base": "ZÉ DOCA",
+        "pacotes": 410,
+        "desconto": 0,
+        "liquido": 820,
+        "pix": "CPF: 081.461.593-70",
+        "pct": 410,
+        "bruto": 820.0
+      },
+      {
+        "nome": "EDMILSON RODRIGUES NETO",
+        "base": "ZÉ DOCA",
+        "pacotes": 196,
+        "desconto": 0,
+        "liquido": 392,
+        "pix": "CPF: 077.677.543-08",
+        "pct": 196,
+        "bruto": 392.0
+      },
+      {
+        "nome": "ELCIO OLIVEIRA SANTOS",
+        "base": "ZÉ DOCA",
+        "pacotes": 850,
+        "desconto": 0,
+        "liquido": 1700,
+        "pix": "CPF: 612.697.403-42",
+        "pct": 850,
+        "bruto": 1700.0
+      },
+      {
+        "nome": "ELINALDA COSTA DE SOUSA",
+        "base": "ZÉ DOCA",
+        "pacotes": 1453,
+        "desconto": 0,
+        "liquido": 2906,
+        "pix": "CPF: 104.445.763-55",
+        "pct": 1453,
+        "bruto": 2906.0
+      },
+      {
+        "nome": "ELISSANDRA EUGENIA NERES DE CARVALHO VIEIRA",
+        "base": "ZÉ DOCA",
+        "pacotes": 984,
+        "desconto": 0,
+        "liquido": 1968,
+        "pix": "60557880394",
+        "pct": 984,
+        "bruto": 1968.0,
+        "pixTipo": "CPF"
+      },
+      {
+        "nome": "GELVANIR SILVA E SILVA",
+        "base": "ZÉ DOCA",
+        "pacotes": 763,
+        "desconto": 0,
+        "liquido": 1526,
+        "pix": "CPF: 630.652.773-79",
+        "pct": 763,
+        "bruto": 1526.0
+      },
+      {
+        "nome": "GUSTAVO HENRIQUE DE CARVALHO VIEIRA",
+        "base": "ZÉ DOCA",
+        "pacotes": 1105,
+        "desconto": 0,
+        "liquido": 2210,
+        "pix": "CPF: 605.578.803-94",
+        "pct": 1105,
+        "bruto": 2210.0
+      },
+      {
+        "nome": "IVANILDO BARBOSA DOS SANTOS MARTINS",
+        "base": "ZÉ DOCA",
+        "pacotes": 899,
+        "desconto": 0,
+        "liquido": 1798,
+        "pix": "CPF: 616.128.973-39",
+        "pct": 899,
+        "bruto": 1798.0
+      },
+      {
+        "nome": "JOÃO PEDRO LOPES PIMENTA",
+        "base": "ZÉ DOCA",
+        "pacotes": 646,
+        "desconto": 0,
+        "liquido": 1292,
+        "pix": "CPF: 035.017.932-86",
+        "pct": 646,
+        "bruto": 1292.0
+      },
+      {
+        "nome": "LUAN DALYSON",
+        "base": "ZÉ DOCA",
+        "pacotes": 631,
+        "desconto": 0,
+        "liquido": 1262,
+        "pix": "CPF: 605.060.983-70",
+        "pct": 631,
+        "bruto": 1262.0
+      },
+      {
+        "nome": "LUIS EDUARDO RODRIGUES PINHEIRO",
+        "base": "ZÉ DOCA",
+        "pacotes": 391,
+        "desconto": 0,
+        "liquido": 782,
+        "pix": "CPF: 614.080.703-40",
+        "pct": 391,
+        "bruto": 782.0
+      },
+      {
+        "nome": "MARCOS JOAB SILVA DE OLIVEIRA",
+        "base": "ZÉ DOCA",
+        "pacotes": 263,
+        "desconto": 0,
+        "liquido": 526,
+        "pix": "CPF: 012.881.162-50",
+        "pct": 263,
+        "bruto": 526.0
+      },
+      {
+        "nome": "MATHEUS SANTOS TEIXEIRA",
+        "base": "ZÉ DOCA",
+        "pacotes": 769,
+        "desconto": 0,
+        "liquido": 1538,
+        "pix": "CPF: 609.821.723-89",
+        "pct": 769,
+        "bruto": 1538.0
+      },
+      {
+        "nome": "MURILO MECENAS",
+        "base": "ZÉ DOCA",
+        "pacotes": 280,
+        "desconto": 0,
+        "liquido": 560,
+        "pix": "CPF: 086.441.483-89",
+        "pct": 280,
+        "bruto": 560.0
+      },
+      {
+        "nome": "NEWSLIR JHUNNOR",
+        "base": "ZÉ DOCA",
+        "pacotes": 838,
+        "desconto": 0,
+        "liquido": 2095,
+        "pix": "CPF: 035.017.932-86",
+        "pct": 838,
+        "bruto": 2095
+      },
+      {
+        "nome": "RAIMUNDO NONATO SANTANA",
+        "base": "ZÉ DOCA",
+        "pacotes": 681,
+        "desconto": 0,
+        "liquido": 1362,
+        "pix": "CPF: 612.680.303-50",
+        "pct": 681,
+        "bruto": 1362.0
+      },
+      {
+        "nome": "VINICIUS LAEL RIBEIRO CRUZ",
+        "base": "ZÉ DOCA",
+        "pacotes": 608,
+        "desconto": 0,
+        "liquido": 1216,
+        "pix": "CPF: 620.104.713-18",
+        "pct": 608,
+        "bruto": 1216.0
+      },
+      {
+        "nome": "VINÍCIUS DE ARAÚJO SILVA",
+        "base": "ZÉ DOCA",
+        "pacotes": 988,
+        "desconto": 0,
+        "liquido": 2223,
+        "pix": "CPF: 064.193.003-80",
+        "pct": 988,
+        "bruto": 2223
+      },
+      {
+        "nome": "WELLINGTON BARBOSA DE COSTA ALBUQUERQUE",
+        "base": "ZÉ DOCA",
+        "pacotes": 881,
+        "desconto": 0,
+        "liquido": 1762,
+        "pix": "CPF: 009.184.762-16",
+        "pct": 881,
+        "bruto": 1762.0
+      },
+      {
+        "nome": "WELLISON DE OLIVEIRA",
+        "base": "ZÉ DOCA",
+        "pacotes": 549,
+        "desconto": 0,
+        "liquido": 1098,
+        "pix": "CPF: 612.448.433-18",
+        "pct": 549,
+        "bruto": 1098.0
+      },
+      {
+        "nome": "WESLEY LOPES PIMENTA",
+        "base": "ZÉ DOCA",
+        "pacotes": 773,
+        "desconto": 0,
+        "liquido": 1546,
+        "pix": "CPF: 625.462.243-28",
+        "pct": 773,
+        "bruto": 1546.0
+      },
+      {
+        "nome": "WILSON JUSTO LIMA",
+        "base": "ZÉ DOCA",
+        "pacotes": 1145,
+        "desconto": 0,
+        "liquido": 2290,
+        "pix": "83246061300",
+        "pixTipo": "CPF",
+        "pct": 1145,
+        "bruto": 2290.0
+      }
+    ]
+  }
+}

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Painel WL Translog</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#0f1117;color:#e0e0e0;min-height:100vh}
+.header{background:linear-gradient(135deg,#1a1f2e,#252b3b);padding:20px 24px;border-bottom:1px solid #2d3348}
+.header h1{font-size:1.4rem;color:#fff;font-weight:600}
+.header p{color:#8b92a5;font-size:.85rem;margin-top:4px}
+.container{max-width:900px;margin:0 auto;padding:16px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.tab{padding:8px 16px;border-radius:8px;border:1px solid #2d3348;background:#1a1f2e;color:#8b92a5;cursor:pointer;font-size:.85rem;transition:all .2s}
+.tab.active{background:#2563eb;color:#fff;border-color:#2563eb}
+.tab:hover:not(.active){background:#252b3b;color:#e0e0e0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-bottom:20px}
+.stat{background:#1a1f2e;border:1px solid #2d3348;border-radius:10px;padding:14px 16px;text-align:center}
+.stat .label{font-size:.75rem;color:#8b92a5;text-transform:uppercase;letter-spacing:.5px}
+.stat .value{font-size:1.5rem;font-weight:700;color:#fff;margin-top:4px}
+.stat .value.green{color:#22c55e}
+.stat .value.blue{color:#3b82f6}
+table{width:100%;border-collapse:collapse;background:#1a1f2e;border-radius:10px;overflow:hidden;border:1px solid #2d3348}
+th{background:#252b3b;padding:10px 12px;text-align:left;font-size:.75rem;color:#8b92a5;text-transform:uppercase;letter-spacing:.5px;position:sticky;top:0}
+td{padding:10px 12px;border-top:1px solid #1e2333;font-size:.85rem}
+tr:hover td{background:#1e2333}
+.base-tag{display:inline-block;padding:2px 8px;border-radius:4px;font-size:.7rem;font-weight:600}
+.base-zd{background:#1e3a5f;color:#60a5fa}
+.base-es{background:#3b1f3a;color:#c084fc}
+.pix-cell{font-family:monospace;font-size:.8rem;color:#94a3b8}
+.empty{text-align:center;padding:40px;color:#8b92a5}
+.filter-row{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap}
+.filter-btn{padding:4px 12px;border-radius:6px;border:1px solid #2d3348;background:transparent;color:#8b92a5;cursor:pointer;font-size:.8rem}
+.filter-btn.active{background:#1e3a5f;color:#60a5fa;border-color:#1e3a5f}
+.updated{font-size:.75rem;color:#4b5563;text-align:center;margin-top:20px;padding:10px}
+@media(max-width:600px){
+  .stats{grid-template-columns:repeat(2,1fr)}
+  td,th{padding:8px 6px;font-size:.78rem}
+  .container{padding:10px}
+}
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>Painel WL Translog</h1>
+  <p>Folha de Pagamento - Motoristas</p>
+</div>
+<div class="container">
+  <div class="tabs" id="tabs"></div>
+  <div class="filter-row" id="filters"></div>
+  <div class="stats" id="stats"></div>
+  <div id="table-container"></div>
+  <div class="updated" id="updated"></div>
+</div>
+
+<script>
+let dados = {};
+let currentQ = null;
+let currentBase = 'TODAS';
+
+async function init() {
+  try {
+    const r = await fetch('dados.json?' + Date.now());
+    dados = await r.json();
+  } catch(e) {
+    document.getElementById('table-container').innerHTML = '<div class="empty">Erro ao carregar dados</div>';
+    return;
+  }
+
+  const quinzenas = Object.keys(dados).sort();
+  if (!quinzenas.length) {
+    document.getElementById('table-container').innerHTML = '<div class="empty">Nenhum dado encontrado</div>';
+    return;
+  }
+
+  renderTabs(quinzenas);
+  selectQ(quinzenas[quinzenas.length - 1]);
+}
+
+function renderTabs(quinzenas) {
+  const el = document.getElementById('tabs');
+  el.innerHTML = quinzenas.map(q => {
+    const [y, m, n] = q.split('-');
+    const meses = ['','Jan','Fev','Mar','Abr','Mai','Jun','Jul','Ago','Set','Out','Nov','Dez'];
+    const label = n + 'Q ' + meses[parseInt(m)] + '/' + y;
+    return '<button class="tab" data-q="' + q + '">' + label + '</button>';
+  }).join('');
+  el.addEventListener('click', e => {
+    if (e.target.dataset.q) selectQ(e.target.dataset.q);
+  });
+}
+
+function selectQ(q) {
+  currentQ = q;
+  currentBase = 'TODAS';
+  document.querySelectorAll('.tab').forEach(t => t.classList.toggle('active', t.dataset.q === q));
+  renderFilters();
+  render();
+}
+
+function renderFilters() {
+  const motoristas = dados[currentQ]?.porMotorista || [];
+  const bases = [...new Set(motoristas.map(m => m.base || 'SEM BASE'))].sort();
+  const el = document.getElementById('filters');
+  el.innerHTML = '<button class="filter-btn active" data-base="TODAS">Todas</button>' +
+    bases.map(b => '<button class="filter-btn" data-base="' + b + '">' + b + '</button>').join('');
+  el.addEventListener('click', e => {
+    if (e.target.dataset.base) {
+      currentBase = e.target.dataset.base;
+      el.querySelectorAll('.filter-btn').forEach(b => b.classList.toggle('active', b.dataset.base === currentBase));
+      render();
+    }
+  });
+}
+
+function render() {
+  let motoristas = dados[currentQ]?.porMotorista || [];
+  if (currentBase !== 'TODAS') {
+    motoristas = motoristas.filter(m => (m.base || 'SEM BASE') === currentBase);
+  }
+
+  // Stats
+  const totalPct = motoristas.reduce((s, m) => s + (parseFloat(m.pacotes) || 0), 0);
+  const totalBruto = motoristas.reduce((s, m) => s + (parseFloat(String(m.bruto || m.liquido || 0).replace(',','.')) || 0), 0);
+  const totalLiquido = motoristas.reduce((s, m) => s + (parseFloat(String(m.liquido || 0).replace(',','.')) || 0), 0);
+
+  document.getElementById('stats').innerHTML =
+    '<div class="stat"><div class="label">Motoristas</div><div class="value blue">' + motoristas.length + '</div></div>' +
+    '<div class="stat"><div class="label">Total Pacotes</div><div class="value">' + totalPct.toLocaleString('pt-BR') + '</div></div>' +
+    '<div class="stat"><div class="label">Total Bruto</div><div class="value green">R$ ' + totalBruto.toLocaleString('pt-BR', {minimumFractionDigits:2}) + '</div></div>' +
+    '<div class="stat"><div class="label">Total Liquido</div><div class="value green">R$ ' + totalLiquido.toLocaleString('pt-BR', {minimumFractionDigits:2}) + '</div></div>';
+
+  // Table
+  if (!motoristas.length) {
+    document.getElementById('table-container').innerHTML = '<div class="empty">Nenhum motorista encontrado</div>';
+    return;
+  }
+
+  let html = '<table><thead><tr><th>#</th><th>Motorista</th><th>Base</th><th>Pacotes</th><th>R$/pct</th><th>Bruto</th><th>Desconto</th><th>Liquido</th><th>PIX</th></tr></thead><tbody>';
+  motoristas.sort((a, b) => (a.nome || '').localeCompare(b.nome || ''));
+  motoristas.forEach((m, i) => {
+    const base = m.base || '-';
+    const baseClass = base.includes('DOCA') ? 'base-zd' : (base.includes('ESTREITO') ? 'base-es' : '');
+    const pct = m.pct || m.valor || '-';
+    const bruto = m.bruto || m.liquido || '-';
+    const desc = m.desconto || '0';
+    const liq = m.liquido || '-';
+    const pix = m.pix || '-';
+
+    html += '<tr>' +
+      '<td>' + (i+1) + '</td>' +
+      '<td><strong>' + (m.nome || '-') + '</strong></td>' +
+      '<td><span class="base-tag ' + baseClass + '">' + base + '</span></td>' +
+      '<td>' + (m.pacotes || 0) + '</td>' +
+      '<td>' + pct + '</td>' +
+      '<td>' + formatMoney(bruto) + '</td>' +
+      '<td>' + formatMoney(desc) + '</td>' +
+      '<td><strong>' + formatMoney(liq) + '</strong></td>' +
+      '<td class="pix-cell">' + pix + '</td>' +
+      '</tr>';
+  });
+  html += '</tbody></table>';
+  document.getElementById('table-container').innerHTML = html;
+  document.getElementById('updated').textContent = 'Atualizado em ' + new Date().toLocaleString('pt-BR');
+}
+
+function formatMoney(v) {
+  if (v === '-' || v === '0' || v === 0) return v;
+  const n = parseFloat(String(v).replace(',', '.'));
+  if (isNaN(n)) return v;
+  return 'R$ ' + n.toLocaleString('pt-BR', {minimumFractionDigits: 2});
+}
+
+init();
+</script>
+</body>
+</html>
