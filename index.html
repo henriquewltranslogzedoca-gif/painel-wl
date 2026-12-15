@@ -17,34 +17,35 @@
 body{background:var(--bg);color:var(--ink);font:15px/1.45 var(--body)}
 .app{max-width:1100px;margin:0 auto;padding:24px 16px 60px}
 
-/* HEADER */
 .header{display:flex;align-items:center;gap:14px;padding-bottom:20px;border-bottom:1px solid var(--line);margin-bottom:24px;position:relative}
 .header::after{content:"";position:absolute;left:0;bottom:-1px;width:72px;height:3px;border-radius:3px;background:var(--accent)}
 .logo{width:44px;height:44px;border-radius:12px;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font:800 11px var(--display);letter-spacing:.04em;flex:none}
 .header h1{font:800 clamp(22px,4vw,30px)/1.15 var(--display);letter-spacing:-.02em}
 .header p{color:var(--muted);font-size:13px;margin-top:2px}
 
-/* QUINZENA TABS */
+.sectabs{display:flex;gap:0;margin-bottom:20px;border-bottom:2px solid var(--line)}
+.sectab{font:700 14px var(--body);padding:10px 20px;border:none;background:transparent;color:var(--muted);cursor:pointer;transition:all .15s;position:relative;border-bottom:2px solid transparent;margin-bottom:-2px}
+.sectab:hover{color:var(--ink)}
+.sectab.active{color:var(--accent);border-bottom-color:var(--accent)}
+
 .qtabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}
 .qtab{font:600 13px var(--body);padding:8px 16px;border-radius:99px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;transition:all .15s}
 .qtab:hover{border-color:var(--muted)}
 .qtab.active{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);box-shadow:0 2px 10px rgba(255,122,61,.25)}
 
-/* BASE FILTERS */
 .filters{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:20px}
 .fbtn{font:600 13px var(--body);padding:6px 14px;border-radius:99px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;transition:all .15s}
 .fbtn:hover{border-color:var(--muted)}
 .fbtn.active{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
 
-/* STATS GRID */
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-bottom:22px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-bottom:22px}
 .stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;display:grid;gap:4px}
 .stat .label{font:600 11px var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .stat .value{font:700 28px var(--display);letter-spacing:-.02em}
 .stat .value.money{font-family:var(--mono);font-size:22px;color:var(--ok)}
 .stat .value.money.liq{color:var(--accent)}
+.stat .value.money.bad{color:var(--bad)}
 
-/* TABLE */
 .tablebox{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
 .tablescroll{overflow-x:auto;max-height:600px;overflow-y:auto}
 table{border-collapse:collapse;width:100%;font:13px var(--mono);font-variant-numeric:tabular-nums}
@@ -62,28 +63,36 @@ tr:hover td{background:rgba(255,255,255,.03)}
 td.num{text-align:right;font-variant-numeric:tabular-nums}
 td.pix{font-size:11px;color:var(--muted);max-width:180px;overflow:hidden;text-overflow:ellipsis}
 
-/* FOOTER */
+.badge{font:600 11px var(--body);padding:3px 8px;border-radius:99px;display:inline-block}
+.badge-desc{background:rgba(255,135,135,.15);color:var(--bad)}
+.badge-ndesc{background:rgba(242,193,78,.15);color:var(--warn)}
+.badge-pend{background:rgba(151,163,176,.15);color:var(--muted)}
+.badge-ok{background:rgba(105,219,124,.15);color:var(--ok)}
+
+.nd-card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:12px}
+.nd-card h3{font:700 14px var(--body);margin-bottom:4px}
+.nd-card .nd-meta{font:12px var(--mono);color:var(--muted);margin-bottom:8px}
+.nd-card .nd-meta span{margin-right:12px}
+
 .footer{text-align:center;color:var(--muted);font-size:12px;margin-top:32px;padding-top:16px;border-top:1px solid var(--line)}
 
-/* LOADING */
 .loading{text-align:center;padding:60px 20px;color:var(--muted);font-size:14px}
 .spinner{width:28px;height:28px;border:3px solid var(--line);border-top-color:var(--accent);border-radius:50%;animation:spin .7s linear infinite;margin:0 auto 12px}
 @keyframes spin{to{transform:rotate(360deg)}}
 
-/* EMPTY */
 .empty{text-align:center;padding:40px 20px;color:var(--muted);font-size:14px}
 
-/* SEARCH */
 .search-box{margin-bottom:14px}
 .search-box input{font:500 14px var(--body);padding:10px 14px;border:1px solid var(--line);border-radius:8px;background:var(--chip);color:var(--ink);width:100%;max-width:320px;outline:none;transition:border-color .15s}
 .search-box input:focus{border-color:var(--accent)}
 .search-box input::placeholder{color:var(--muted)}
 
-@media (max-width:600px){
+@media(max-width:600px){
   .stats{grid-template-columns:1fr 1fr}
   .stat .value{font-size:22px}
   .stat .value.money{font-size:17px}
   td,th{padding:8px 10px;font-size:12px}
+  .sectab{padding:8px 12px;font-size:13px}
 }
 </style>
 </head>
@@ -93,20 +102,16 @@ td.pix{font-size:11px;color:var(--muted);max-width:180px;overflow:hidden;text-ov
     <div class="logo">WL</div>
     <div>
       <h1>Painel WL Translog</h1>
-      <p>Folha de Pagamento &mdash; Motoristas</p>
+      <p id="subtitle">Folha de Pagamento</p>
     </div>
   </div>
-
-  <div id="root">
-    <div class="loading"><div class="spinner"></div>Carregando dados...</div>
-  </div>
-
+  <div id="root"><div class="loading"><div class="spinner"></div>Carregando dados...</div></div>
   <div class="footer">WL Translog &bull; Administrativo SPX</div>
 </div>
-
 <script>
 (async()=>{
   const root=document.getElementById("root");
+  const subtitle=document.getElementById("subtitle");
   let dados;
   try{
     const r=await fetch("dados.json");
@@ -117,37 +122,23 @@ td.pix{font-size:11px;color:var(--muted);max-width:180px;overflow:hidden;text-ov
     return;
   }
 
-  const quinzenas=Object.keys(dados).sort((a,b)=>{
-    const [ya,qa]=a.split("-");const [yb,qb]=b.split("-");
-    return ya-yb||qa-qb;
+  const quinzenas=Object.keys(dados).filter(k=>k!=='_aplicados').sort((a,b)=>{
+    const pa=a.split("-"),pb=b.split("-");
+    return(+pa[0]-pb[0])||(+pa[1]-pb[1])||(+pa[2]-pb[2]);
   });
   if(!quinzenas.length){root.innerHTML='<div class="empty">Nenhuma quinzena encontrada</div>';return;}
 
-  let qAtiva=quinzenas[quinzenas.length-1];
-  let baseAtiva="Todas";
-  let busca="";
-  let sortCol=null,sortDir=1;
+  let secao="folha",qAtiva=quinzenas[quinzenas.length-1],baseAtiva="Todas",busca="",sortCol=null,sortDir=1;
 
-  function label(q){
-    const p=q.split("-");
-    if(p.length===2){
-      const ms=["","Jan","Fev","Mar","Abr","Mai","Jun","Jul","Ago","Set","Out","Nov","Dez"];
-      return(p[1]==="1"?"1ª Q ":"2ª Q ")+ms[+p[0].split("-")[0]?.length>2?+p[0].slice(-2):0]+"/"+p[0];
-    }
-    // format like 2026-11-2 → "2ª Q Nov/2026"
+  function labelQ(q){
     const m=q.match(/(\d{4})-(\d{1,2})-(\d)/);
-    if(m){
-      const ms=["","Jan","Fev","Mar","Abr","Mai","Jun","Jul","Ago","Set","Out","Nov","Dez"];
-      return m[3]+"ª Q "+ms[+m[2]]+"/"+m[1];
-    }
+    if(m){const ms=["","Jan","Fev","Mar","Abr","Mai","Jun","Jul","Ago","Set","Out","Nov","Dez"];return m[3]+"ª Q "+ms[+m[2]]+"/"+m[1];}
     return q;
   }
-
-  function getBases(list){
-    const s=new Set();list.forEach(m=>s.add(m.base||"?"));
-    return [...s].sort();
+  function baseClass(b){
+    if(!b)return"";const u=b.toUpperCase();
+    if(u.includes("DOCA"))return"base-zd";if(u.includes("ESTREITO"))return"base-es";if(u.includes("VALEN"))return"base-vl";return"";
   }
-
   function fmt(v){
     if(v==null||v==="")return"-";
     const n=typeof v==="string"?parseFloat(v.replace(",",".")):v;
@@ -160,122 +151,201 @@ td.pix{font-size:11px;color:var(--muted);max-width:180px;overflow:hidden;text-ov
     if(isNaN(n))return v;
     return n.toLocaleString("pt-BR");
   }
-
-  function render(){
-    const list=dados[qAtiva]?.porMotorista||[];
-    const bases=getBases(list);
-    let filtered=baseAtiva==="Todas"?list:list.filter(m=>(m.base||"?")=== baseAtiva);
-    if(busca){
-      const q=busca.toLowerCase();
-      filtered=filtered.filter(m=>(m.nome||"").toLowerCase().includes(q));
-    }
-
-    // sorting
-    if(sortCol!==null){
-      const key=["nome","base","pacotes","bruto","desconto","liquido","pix"][sortCol];
-      filtered=[...filtered].sort((a,b)=>{
-        let va=a[key],vb=b[key];
-        if(typeof va==="string"&&!isNaN(parseFloat(va.replace(",","."))))va=parseFloat(va.replace(",","."));
-        if(typeof vb==="string"&&!isNaN(parseFloat(vb.replace(",","."))))vb=parseFloat(vb.replace(",","."));
-        if(va==null)va="";if(vb==null)vb="";
-        if(typeof va==="number"&&typeof vb==="number")return(va-vb)*sortDir;
-        return String(va).localeCompare(String(vb),"pt-BR")*sortDir;
-      });
-    }
-
-    // totals
-    let totPac=0,totBruto=0,totDesc=0,totLiq=0;
-    filtered.forEach(m=>{
-      const p=typeof m.pacotes==="string"?parseFloat(m.pacotes.replace(",",".")):m.pacotes||0;
-      const b=typeof m.bruto==="string"?parseFloat(m.bruto.replace(",",".")):m.bruto||0;
-      const d=typeof m.desconto==="string"?parseFloat(m.desconto.replace(",",".")):m.desconto||0;
-      const l=typeof m.liquido==="string"?parseFloat(m.liquido.replace(",",".")):m.liquido||0;
-      totPac+=p;totBruto+=b;totDesc+=d;totLiq+=l;
+  function fmtData(d){
+    if(!d)return"-";const m=d.match(/(\d{4})-(\d{2})-(\d{2})/);if(m)return m[3]+"/"+m[2]+"/"+m[1];return d;}
+  function arw(i){return sortCol===i?'<span class="arrow">'+(sortDir===1?"▲":"▼")+'</span>':'<span class="arrow">▲</span>';}
+  function sortList(arr,col,dir,keys){
+    return[...arr].sort((a,b)=>{
+      let va=a[keys[col]],vb=b[keys[col]];
+      if(typeof va==="string"&&!isNaN(parseFloat(va.replace(",","."))))va=parseFloat(va.replace(",","."));
+      if(typeof vb==="string"&&!isNaN(parseFloat(vb.replace(",","."))))vb=parseFloat(vb.replace(",","."));
+      if(va==null)va="";if(vb==null)vb="";
+      if(typeof va==="number"&&typeof vb==="number")return(va-vb)*dir;
+      return String(va).localeCompare(String(vb),"pt-BR")*dir;
     });
+  }
 
-    function baseClass(b){
-      if(!b)return"";
-      const u=b.toUpperCase();
-      if(u.includes("DOCA"))return"base-zd";
-      if(u.includes("ESTREITO"))return"base-es";
-      if(u.includes("VALEN"))return"base-vl";
-      return"";
-    }
-
-    function arw(i){
-      if(sortCol!==i)return'<span class="arrow">▲</span>';
-      return'<span class="arrow">'+(sortDir===1?"▲":"▼")+'</span>';
-    }
-
-    root.innerHTML=`
-      <div class="qtabs">
-        ${quinzenas.map(q=>`<button class="qtab${q===qAtiva?" active":""}" data-q="${q}">${label(q)}</button>`).join("")}
+  // ===== FOLHA =====
+  function renderFolha(){
+    subtitle.textContent="Folha de Pagamento";
+    const list=dados[qAtiva]?.porMotorista||[];
+    const bases=[...new Set(list.map(m=>m.base||"?"))].sort();
+    let f=baseAtiva==="Todas"?list:list.filter(m=>(m.base||"?")===baseAtiva);
+    if(busca){const q=busca.toLowerCase();f=f.filter(m=>(m.nome||"").toLowerCase().includes(q));}
+    if(sortCol!==null)f=sortList(f,sortCol,sortDir,["nome","base","pacotes","bruto","desconto","liquido","pix"]);
+    let tp=0,tb=0,td=0,tl=0;
+    f.forEach(m=>{tp+=(parseFloat(m.pacotes)||0);tb+=(parseFloat(m.bruto)||0);td+=(parseFloat(m.desconto)||0);tl+=(parseFloat(m.liquido)||0);});
+    return`
+      <div class="stats">
+        <div class="stat"><div class="label">Motoristas</div><div class="value">${f.length}</div></div>
+        <div class="stat"><div class="label">Total Pacotes</div><div class="value">${fmtN(tp)}</div></div>
+        <div class="stat"><div class="label">Total Bruto</div><div class="value money">${fmt(tb)}</div></div>
+        <div class="stat"><div class="label">Total Líquido</div><div class="value money liq">${fmt(tl)}</div></div>
       </div>
       <div class="filters">
         <button class="fbtn${baseAtiva==="Todas"?" active":""}" data-b="Todas">Todas</button>
         ${bases.map(b=>`<button class="fbtn${b===baseAtiva?" active":""}" data-b="${b}">${b}</button>`).join("")}
       </div>
-      <div class="stats">
-        <div class="stat"><div class="label">Motoristas</div><div class="value">${filtered.length}</div></div>
-        <div class="stat"><div class="label">Total Pacotes</div><div class="value">${fmtN(totPac)}</div></div>
-        <div class="stat"><div class="label">Total Bruto</div><div class="value money">${fmt(totBruto)}</div></div>
-        <div class="stat"><div class="label">Total Líquido</div><div class="value money liq">${fmt(totLiq)}</div></div>
-      </div>
       <div class="search-box"><input type="text" placeholder="Buscar motorista..." value="${busca}"></div>
-      <div class="tablebox"><div class="tablescroll">
-        <table>
-          <thead><tr>
-            <th style="width:36px">#</th>
-            <th class="${sortCol===0?"sorted":""}" data-s="0">Motorista ${arw(0)}</th>
-            <th class="${sortCol===1?"sorted":""}" data-s="1">Base ${arw(1)}</th>
-            <th class="${sortCol===2?"sorted":""}" data-s="2" style="text-align:right">Pacotes ${arw(2)}</th>
-            <th style="text-align:right">R$/Pct</th>
-            <th class="${sortCol===3?"sorted":""}" data-s="3" style="text-align:right">Bruto ${arw(3)}</th>
-            <th class="${sortCol===4?"sorted":""}" data-s="4" style="text-align:right">Desconto ${arw(4)}</th>
-            <th class="${sortCol===5?"sorted":""}" data-s="5" style="text-align:right">Líquido ${arw(5)}</th>
-            <th class="${sortCol===6?"sorted":""}" data-s="6">PIX ${arw(6)}</th>
-          </tr></thead>
-          <tbody>
-            ${filtered.length?filtered.map((m,i)=>{
-              const pct=m.pct||"";
-              return`<tr>
-                <td style="color:var(--muted)">${i+1}</td>
-                <td><b>${m.nome||"-"}</b></td>
-                <td><span class="base-tag ${baseClass(m.base)}">${m.base||"-"}</span></td>
-                <td class="num">${fmtN(m.pacotes)}</td>
-                <td class="num">${pct||"-"}</td>
-                <td class="num">${fmt(m.bruto)}</td>
-                <td class="num">${fmt(m.desconto)}</td>
-                <td class="num" style="font-weight:600">${fmt(m.liquido)}</td>
-                <td class="pix">${m.pix||"-"}</td>
-              </tr>`;
-            }).join(""):'<tr><td colspan="9" class="empty">Nenhum motorista encontrado</td></tr>'}
-          </tbody>
-        </table>
-      </div></div>
-    `;
-
-    // event: quinzena tabs
-    root.querySelectorAll(".qtab").forEach(btn=>{
-      btn.onclick=()=>{qAtiva=btn.dataset.q;sortCol=null;sortDir=1;render();};
-    });
-    // event: base filters
-    root.querySelectorAll(".fbtn").forEach(btn=>{
-      btn.onclick=()=>{baseAtiva=btn.dataset.b;render();};
-    });
-    // event: sort
-    root.querySelectorAll("th[data-s]").forEach(th=>{
-      th.onclick=()=>{
-        const c=+th.dataset.s;
-        if(sortCol===c)sortDir*=-1;else{sortCol=c;sortDir=1;}
-        render();
-      };
-    });
-    // event: search
-    const inp=root.querySelector(".search-box input");
-    if(inp)inp.oninput=()=>{busca=inp.value;render();};
+      <div class="tablebox"><div class="tablescroll"><table>
+        <thead><tr>
+          <th style="width:36px">#</th>
+          <th class="${sortCol===0?"sorted":""}" data-s="0">Motorista ${arw(0)}</th>
+          <th class="${sortCol===1?"sorted":""}" data-s="1">Base ${arw(1)}</th>
+          <th class="${sortCol===2?"sorted":""}" data-s="2" style="text-align:right">Pacotes ${arw(2)}</th>
+          <th style="text-align:right">R$/Pct</th>
+          <th class="${sortCol===3?"sorted":""}" data-s="3" style="text-align:right">Bruto ${arw(3)}</th>
+          <th class="${sortCol===4?"sorted":""}" data-s="4" style="text-align:right">Desconto ${arw(4)}</th>
+          <th class="${sortCol===5?"sorted":""}" data-s="5" style="text-align:right">Líquido ${arw(5)}</th>
+          <th class="${sortCol===6?"sorted":""}" data-s="6">PIX ${arw(6)}</th>
+        </tr></thead>
+        <tbody>${f.length?f.map((m,i)=>`<tr>
+          <td style="color:var(--muted)">${i+1}</td>
+          <td><b>${m.nome||"-"}</b></td>
+          <td><span class="base-tag ${baseClass(m.base)}">${m.base||"-"}</span></td>
+          <td class="num">${fmtN(m.pacotes)}</td>
+          <td class="num">${m.pct||"-"}</td>
+          <td class="num">${fmt(m.bruto)}</td>
+          <td class="num">${fmt(m.desconto)}</td>
+          <td class="num" style="font-weight:600">${fmt(m.liquido)}</td>
+          <td class="pix">${m.pix||"-"}</td>
+        </tr>`).join(""):'<tr><td colspan="9" class="empty">Nenhum motorista</td></tr>'}</tbody>
+      </table></div></div>`;
   }
 
+  // ===== LINE HAUL =====
+  function renderLineHaul(){
+    subtitle.textContent="Line Haul — Viagens";
+    const viagens=dados[qAtiva]?.linehaul||[];
+    const bases=[...new Set(viagens.map(v=>v.base||"?"))].sort();
+    let f=baseAtiva==="Todas"?viagens:viagens.filter(v=>(v.base||"").toUpperCase().includes(baseAtiva.toUpperCase()));
+    if(busca){const q=busca.toLowerCase();f=f.filter(v=>(v.motorista||"").toLowerCase().includes(q)||(v.placa||"").toLowerCase().includes(q));}
+    if(sortCol!==null)f=sortList(f,sortCol,sortDir,["data","motorista","base","origem","destino","tipo","veiculo","placa"]);
+    const idas=f.filter(v=>(v.tipo||"").toLowerCase()==="ida").length;
+    const voltas=f.filter(v=>(v.tipo||"").toLowerCase()==="volta").length;
+    const mots=new Set(f.map(v=>v.motorista)).size;
+    return`
+      <div class="stats">
+        <div class="stat"><div class="label">Total Viagens</div><div class="value">${f.length}</div></div>
+        <div class="stat"><div class="label">Idas</div><div class="value">${idas}</div></div>
+        <div class="stat"><div class="label">Voltas</div><div class="value">${voltas}</div></div>
+        <div class="stat"><div class="label">Motoristas</div><div class="value">${mots}</div></div>
+      </div>
+      <div class="filters">
+        <button class="fbtn${baseAtiva==="Todas"?" active":""}" data-b="Todas">Todas</button>
+        ${bases.map(b=>`<button class="fbtn${b===baseAtiva?" active":""}" data-b="${b}">${b}</button>`).join("")}
+      </div>
+      <div class="search-box"><input type="text" placeholder="Buscar motorista, placa..." value="${busca}"></div>
+      <div class="tablebox"><div class="tablescroll"><table>
+        <thead><tr>
+          <th style="width:36px">#</th>
+          <th class="${sortCol===0?"sorted":""}" data-s="0">Data ${arw(0)}</th>
+          <th class="${sortCol===1?"sorted":""}" data-s="1">Motorista ${arw(1)}</th>
+          <th class="${sortCol===2?"sorted":""}" data-s="2">Base ${arw(2)}</th>
+          <th class="${sortCol===3?"sorted":""}" data-s="3">Origem ${arw(3)}</th>
+          <th class="${sortCol===4?"sorted":""}" data-s="4">Destino ${arw(4)}</th>
+          <th class="${sortCol===5?"sorted":""}" data-s="5">Tipo ${arw(5)}</th>
+          <th class="${sortCol===6?"sorted":""}" data-s="6">Veículo ${arw(6)}</th>
+          <th class="${sortCol===7?"sorted":""}" data-s="7">Placa ${arw(7)}</th>
+        </tr></thead>
+        <tbody>${f.length?f.map((v,i)=>`<tr>
+          <td style="color:var(--muted)">${i+1}</td>
+          <td>${fmtData(v.data)}</td>
+          <td><b>${v.motorista||"-"}</b></td>
+          <td><span class="base-tag ${baseClass(v.base)}">${v.base||"-"}</span></td>
+          <td style="font-size:12px">${v.origem||"-"}</td>
+          <td style="font-size:12px">${v.destino||"-"}</td>
+          <td>${v.tipo||"-"}</td>
+          <td>${v.veiculo||"-"}</td>
+          <td>${v.placa||"-"}</td>
+        </tr>`).join(""):'<tr><td colspan="9" class="empty">Nenhuma viagem</td></tr>'}</tbody>
+      </table></div></div>`;
+  }
+
+  // ===== DESCONTOS ND =====
+  function renderDescontos(){
+    subtitle.textContent="Descontos ND";
+    const desc=dados[qAtiva]?.descontos||{itens:[],nds:[]};
+    const itens=desc.itens||[];const nds=desc.nds||[];
+    const bases=[...new Set(itens.map(d=>d.base||"?"))].sort();
+    let f=baseAtiva==="Todas"?itens:itens.filter(d=>(d.base||"").toUpperCase().includes(baseAtiva.toUpperCase()));
+    if(busca){const q=busca.toLowerCase();f=f.filter(d=>(d.motorista||"").toLowerCase().includes(q)||(d.br||"").toLowerCase().includes(q)||(d.nd||"").toLowerCase().includes(q));}
+    if(sortCol!==null)f=sortList(f,sortCol,sortDir,["br","nd","motorista","base","valor","acao","motivo","extravio"]);
+    const descontados=f.filter(d=>d.acao==="descontar"||d.descontado).length;
+    const naoDesc=f.filter(d=>d.acao==="nao_descontar"||d.acao==="naoDescontar").length;
+    const totalDescVal=f.filter(d=>d.acao==="descontar"||d.descontado).reduce((s,d)=>s+(parseFloat(d.valor)||0),0);
+
+    function acaoBadge(d){
+      if(d.descontado||d.acao==="descontar")return'<span class="badge badge-desc">Descontar</span>';
+      if(d.acao==="nao_descontar"||d.acao==="naoDescontar")return'<span class="badge badge-ndesc">Não descontar</span>';
+      return'<span class="badge badge-pend">Pendente</span>';
+    }
+    let ndsHtml="";
+    if(nds.length){
+      ndsHtml='<div style="margin-bottom:16px">';
+      nds.forEach(nd=>{ndsHtml+=`<div class="nd-card"><h3>${nd.ref||nd.arquivo||"-"}</h3><div class="nd-meta"><span>Emissão: ${fmtData(nd.emissao)}</span><span>Vencimento: ${fmtData(nd.vencimento)}</span><span>Total: ${fmt(nd.total)}</span><span>${nd.qtd||0} BRs</span></div></div>`;});
+      ndsHtml+="</div>";
+    }
+    return`
+      <div class="stats">
+        <div class="stat"><div class="label">Total BRs</div><div class="value">${f.length}</div></div>
+        <div class="stat"><div class="label">Descontadas</div><div class="value" style="color:var(--bad)">${descontados}</div></div>
+        <div class="stat"><div class="label">Não Descontadas</div><div class="value" style="color:var(--warn)">${naoDesc}</div></div>
+        <div class="stat"><div class="label">Valor Descontado</div><div class="value money bad">${fmt(totalDescVal)}</div></div>
+      </div>
+      ${ndsHtml}
+      <div class="filters">
+        <button class="fbtn${baseAtiva==="Todas"?" active":""}" data-b="Todas">Todas</button>
+        ${bases.map(b=>`<button class="fbtn${b===baseAtiva?" active":""}" data-b="${b}">${b}</button>`).join("")}
+      </div>
+      <div class="search-box"><input type="text" placeholder="Buscar motorista, BR, ND..." value="${busca}"></div>
+      <div class="tablebox"><div class="tablescroll"><table>
+        <thead><tr>
+          <th style="width:36px">#</th>
+          <th class="${sortCol===0?"sorted":""}" data-s="0">BR ${arw(0)}</th>
+          <th class="${sortCol===1?"sorted":""}" data-s="1">ND ${arw(1)}</th>
+          <th class="${sortCol===2?"sorted":""}" data-s="2">Motorista ${arw(2)}</th>
+          <th class="${sortCol===3?"sorted":""}" data-s="3">Base ${arw(3)}</th>
+          <th class="${sortCol===4?"sorted":""}" data-s="4" style="text-align:right">Valor ${arw(4)}</th>
+          <th class="${sortCol===5?"sorted":""}" data-s="5">Ação ${arw(5)}</th>
+          <th class="${sortCol===6?"sorted":""}" data-s="6">Motivo ${arw(6)}</th>
+          <th class="${sortCol===7?"sorted":""}" data-s="7">Extravio ${arw(7)}</th>
+        </tr></thead>
+        <tbody>${f.length?f.map((d,i)=>`<tr>
+          <td style="color:var(--muted)">${i+1}</td>
+          <td style="font-size:11px">${d.br||"-"}</td>
+          <td style="font-size:11px">${(d.nd||"-").replace(/^ND_SHPX/,"ND_")}</td>
+          <td><b>${d.motorista||"-"}</b></td>
+          <td><span class="base-tag ${baseClass(d.base)}">${d.base||"-"}</span></td>
+          <td class="num">${fmt(d.valor)}</td>
+          <td>${acaoBadge(d)}</td>
+          <td style="font-size:12px;max-width:200px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap" title="${(d.motivo||"").replace(/"/g,'&quot;')}">${d.motivo||"-"}</td>
+          <td>${fmtData(d.extravio)}</td>
+        </tr>`).join(""):'<tr><td colspan="9" class="empty">Nenhum desconto</td></tr>'}</tbody>
+      </table></div></div>`;
+  }
+
+  // ===== RENDER =====
+  function render(){
+    let content;
+    if(secao==="folha")content=renderFolha();
+    else if(secao==="linehaul")content=renderLineHaul();
+    else content=renderDescontos();
+    root.innerHTML=`
+      <div class="sectabs">
+        <button class="sectab${secao==="folha"?" active":""}" data-sec="folha">📋 Folha</button>
+        <button class="sectab${secao==="linehaul"?" active":""}" data-sec="linehaul">🚛 Line Haul</button>
+        <button class="sectab${secao==="descontos"?" active":""}" data-sec="descontos">📦 Descontos ND</button>
+      </div>
+      <div class="qtabs">${quinzenas.map(q=>`<button class="qtab${q===qAtiva?" active":""}" data-q="${q}">${labelQ(q)}</button>`).join("")}</div>
+      ${content}`;
+    root.querySelectorAll(".sectab").forEach(btn=>{btn.onclick=()=>{secao=btn.dataset.sec;sortCol=null;sortDir=1;busca="";baseAtiva="Todas";render();};});
+    root.querySelectorAll(".qtab").forEach(btn=>{btn.onclick=()=>{qAtiva=btn.dataset.q;sortCol=null;sortDir=1;render();};});
+    root.querySelectorAll(".fbtn").forEach(btn=>{btn.onclick=()=>{baseAtiva=btn.dataset.b;render();};});
+    root.querySelectorAll("th[data-s]").forEach(th=>{th.onclick=()=>{const c=+th.dataset.s;if(sortCol===c)sortDir*=-1;else{sortCol=c;sortDir=1;}render();};});
+    const inp=root.querySelector(".search-box input");
+    if(inp){inp.oninput=()=>{busca=inp.value;render();};}
+  }
   render();
 })();
 </script>
