@@ -219,7 +219,7 @@ td.pix{font-size:12px;color:var(--ok);font-family:var(--mono);letter-spacing:.02
   // ===== FOLHA =====
   function renderFolha(){
     subtitle.textContent="Folha de Pagamento";
-    const list=dados[qAtiva]?.porMotorista||[];
+    const list=(dados[qAtiva]?.porMotorista||[]).map(m=>{const p=parseFloat(m.pacotes)||0,d=parseFloat(m.desconto)||0,l=parseFloat(m.liquido)||0,b=m.bruto!=null?parseFloat(m.bruto):l+d,pc=p>0?(b/p):0;return Object.assign({},m,{bruto:b,pct:"R$ "+pc.toFixed(2).replace(".",",")});});
     const bases=[...new Set(list.map(m=>m.base||"?"))].sort();
     let f=baseAtiva==="Todas"?list:list.filter(m=>(m.base||"?")===baseAtiva);
     if(busca){const q=busca.toLowerCase();f=f.filter(m=>(m.nome||"").toLowerCase().includes(q)||(m.pix||"").toLowerCase().includes(q));}
