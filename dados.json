@@ -2004,11 +2004,11 @@
       {
         "nome": "JANDERSON DE SOUSA SILVA",
         "base": "ESTREITO",
-        "pacotes": 1748,
-        "bruto": 4370.0,
+        "pacotes": 838,
+        "bruto": 2095.0,
         "pct": "R$ 2,50",
         "desconto": 0.0,
-        "liquido": 4370.0,
+        "liquido": 2095.0,
         "pix": "CPF: 61499947321"
       },
       {
@@ -2380,6 +2380,16 @@
         "desconto": 0.0,
         "liquido": 2498.0,
         "pix": "CPF: 83246061300"
+      },
+      {
+        "nome": "WANDERSON DE SOUSA PACIFICO",
+        "base": "ESTREITO",
+        "pacotes": 910,
+        "bruto": 2275.0,
+        "pct": "R$ 2,50",
+        "desconto": 0.0,
+        "liquido": 2275.0,
+        "pix": ""
       }
     ],
     "label": "1ª quinzena DEZ/2026",
