@@ -15,7 +15,7 @@
 }
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:var(--bg);color:var(--ink);font:15px/1.45 var(--body)}
-.app{max-width:1100px;margin:0 auto;padding:24px 16px 60px}
+.app{max-width:1440px;margin:0 auto;padding:24px 20px 60px}
 
 .header{display:flex;align-items:center;gap:14px;padding-bottom:20px;border-bottom:1px solid var(--line);margin-bottom:24px;position:relative}
 .header::after{content:"";position:absolute;left:0;bottom:-1px;width:72px;height:3px;border-radius:3px;background:var(--accent)}
@@ -47,13 +47,13 @@ body{background:var(--bg);color:var(--ink);font:15px/1.45 var(--body)}
 .stat .value.money.bad{color:var(--bad)}
 
 .tablebox{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
-.tablescroll{overflow-x:auto;max-height:600px;overflow-y:auto}
+.tablescroll{overflow-x:auto;max-height:700px;overflow-y:auto}
 table{border-collapse:collapse;width:100%;font:13px var(--mono);font-variant-numeric:tabular-nums}
-th{position:sticky;top:0;z-index:2;background:var(--panel);font:600 11px var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding:12px 14px;border-bottom:2px solid var(--line);text-align:left;white-space:nowrap;cursor:pointer;user-select:none}
+th{position:sticky;top:0;z-index:2;background:var(--panel);font:600 11px var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding:12px 12px;border-bottom:2px solid var(--line);text-align:left;white-space:nowrap;cursor:pointer;user-select:none}
 th:hover{color:var(--ink)}
 th .arrow{font-size:10px;margin-left:4px;opacity:.5}
 th.sorted .arrow{opacity:1;color:var(--accent)}
-td{padding:10px 14px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:10px 12px;border-bottom:1px solid var(--line);white-space:nowrap}
 tr:last-child td{border-bottom:none}
 tr:hover td{background:rgba(255,255,255,.03)}
 .base-tag{font:600 11px var(--body);padding:3px 8px;border-radius:99px;display:inline-block;letter-spacing:.02em}
@@ -61,7 +61,7 @@ tr:hover td{background:rgba(255,255,255,.03)}
 .base-es{background:rgba(105,219,124,.15);color:var(--ok)}
 .base-vl{background:rgba(242,193,78,.15);color:var(--warn)}
 td.num{text-align:right;font-variant-numeric:tabular-nums}
-td.pix{font-size:11px;color:var(--muted);max-width:180px;overflow:hidden;text-overflow:ellipsis}
+td.pix{font-size:12px;color:var(--ok);font-family:var(--mono);letter-spacing:.02em}
 
 .badge{font:600 11px var(--body);padding:3px 8px;border-radius:99px;display:inline-block}
 .badge-desc{background:rgba(255,135,135,.15);color:var(--bad)}
@@ -87,12 +87,55 @@ td.pix{font-size:11px;color:var(--muted);max-width:180px;overflow:hidden;text-ov
 .search-box input:focus{border-color:var(--accent)}
 .search-box input::placeholder{color:var(--muted)}
 
+.toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:14px}
+.toolbar .search-box{margin-bottom:0;flex:1;min-width:200px}
+.btn-pdf{font:600 13px var(--body);padding:9px 18px;border-radius:8px;border:1px solid var(--accent);background:transparent;color:var(--accent);cursor:pointer;transition:all .15s;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.btn-pdf:hover{background:var(--accent);color:var(--accent-ink)}
+
+@media print{
+  *{color-adjust:exact;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body{background:#fff!important;color:#1a1a1a!important;font-size:11px!important}
+  .app{max-width:100%!important;padding:0!important}
+  .header{padding-bottom:10px!important;margin-bottom:12px!important;border-bottom:2px solid #333!important}
+  .header::after{display:none}
+  .logo{background:#ff7a3d!important;color:#fff!important}
+  .header h1{font-size:20px!important;color:#1a1a1a!important}
+  .header p{color:#555!important}
+  .sectabs,.qtabs,.filters,.toolbar,.footer,.btn-pdf{display:none!important}
+  #print-info{display:block!important;font:600 13px var(--body);color:#333;margin-bottom:10px;padding-bottom:8px;border-bottom:1px solid #ccc}
+  .stats{margin-bottom:12px!important}
+  .stat{background:#f5f5f5!important;border:1px solid #ddd!important;padding:10px 12px!important}
+  .stat .label{color:#555!important}
+  .stat .value{font-size:20px!important;color:#1a1a1a!important}
+  .stat .value.money{color:#1a7a2e!important}
+  .stat .value.money.liq{color:#c55a1f!important}
+  .stat .value.money.bad{color:#c33!important}
+  .tablebox{border:1px solid #ccc!important;background:#fff!important}
+  .tablescroll{max-height:none!important;overflow:visible!important}
+  table{font-size:10px!important}
+  th{background:#eee!important;color:#333!important;border-bottom:2px solid #999!important;padding:6px 8px!important}
+  td{border-bottom:1px solid #ddd!important;padding:5px 8px!important;color:#1a1a1a!important}
+  tr:hover td{background:transparent!important}
+  .base-tag{border:1px solid #999!important;background:#eee!important;color:#333!important}
+  td.pix{color:#1a7a2e!important}
+  td.num{color:#1a1a1a!important}
+  .badge{border:1px solid #999!important}
+  .badge-desc{background:#fdd!important;color:#c33!important}
+  .badge-ndesc{background:#fec!important;color:#a80!important}
+  .badge-pend{background:#eee!important;color:#666!important}
+  .nd-card{background:#f5f5f5!important;border:1px solid #ddd!important}
+  .nd-card h3{color:#1a1a1a!important}
+  .nd-card .nd-meta{color:#555!important}
+}
+#print-info{display:none}
+
 @media(max-width:600px){
   .stats{grid-template-columns:1fr 1fr}
   .stat .value{font-size:22px}
   .stat .value.money{font-size:17px}
-  td,th{padding:8px 10px;font-size:12px}
+  td,th{padding:8px 8px;font-size:11px}
   .sectab{padding:8px 12px;font-size:13px}
+  td.pix{font-size:10px}
 }
 </style>
 </head>
@@ -105,6 +148,7 @@ td.pix{font-size:11px;color:var(--muted);max-width:180px;overflow:hidden;text-ov
       <p id="subtitle">Folha de Pagamento</p>
     </div>
   </div>
+  <div id="print-info"></div>
   <div id="root"><div class="loading"><div class="spinner"></div>Carregando dados...</div></div>
   <div class="footer">WL Translog &bull; Administrativo SPX</div>
 </div>
@@ -165,13 +209,20 @@ td.pix{font-size:11px;color:var(--muted);max-width:180px;overflow:hidden;text-ov
     });
   }
 
+  function fmtPix(p){
+    if(!p||p==="-")return"-";
+    if(/^\d{11}$/.test(p))return p.replace(/(\d{3})(\d{3})(\d{3})(\d{2})/,"$1.$2.$3-$4");
+    if(/^\d{14}$/.test(p))return p.replace(/(\d{2})(\d{3})(\d{3})(\d{4})(\d{2})/,"$1.$2.$3/$4-$5");
+    return p;
+  }
+
   // ===== FOLHA =====
   function renderFolha(){
     subtitle.textContent="Folha de Pagamento";
     const list=dados[qAtiva]?.porMotorista||[];
     const bases=[...new Set(list.map(m=>m.base||"?"))].sort();
     let f=baseAtiva==="Todas"?list:list.filter(m=>(m.base||"?")===baseAtiva);
-    if(busca){const q=busca.toLowerCase();f=f.filter(m=>(m.nome||"").toLowerCase().includes(q));}
+    if(busca){const q=busca.toLowerCase();f=f.filter(m=>(m.nome||"").toLowerCase().includes(q)||(m.pix||"").toLowerCase().includes(q));}
     if(sortCol!==null)f=sortList(f,sortCol,sortDir,["nome","base","pacotes","bruto","desconto","liquido","pix"]);
     let tp=0,tb=0,td=0,tl=0;
     f.forEach(m=>{tp+=(parseFloat(m.pacotes)||0);tb+=(parseFloat(m.bruto)||0);td+=(parseFloat(m.desconto)||0);tl+=(parseFloat(m.liquido)||0);});
@@ -186,7 +237,7 @@ td.pix{font-size:11px;color:var(--muted);max-width:180px;overflow:hidden;text-ov
         <button class="fbtn${baseAtiva==="Todas"?" active":""}" data-b="Todas">Todas</button>
         ${bases.map(b=>`<button class="fbtn${b===baseAtiva?" active":""}" data-b="${b}">${b}</button>`).join("")}
       </div>
-      <div class="search-box"><input type="text" placeholder="Buscar motorista..." value="${busca}"></div>
+      <div class="toolbar"><div class="search-box"><input type="text" placeholder="Buscar motorista ou PIX..." value="${busca}"></div><button class="btn-pdf" id="btnPdf">📄 Exportar PDF</button></div>
       <div class="tablebox"><div class="tablescroll"><table>
         <thead><tr>
           <th style="width:36px">#</th>
@@ -197,7 +248,7 @@ td.pix{font-size:11px;color:var(--muted);max-width:180px;overflow:hidden;text-ov
           <th class="${sortCol===3?"sorted":""}" data-s="3" style="text-align:right">Bruto ${arw(3)}</th>
           <th class="${sortCol===4?"sorted":""}" data-s="4" style="text-align:right">Desconto ${arw(4)}</th>
           <th class="${sortCol===5?"sorted":""}" data-s="5" style="text-align:right">Líquido ${arw(5)}</th>
-          <th class="${sortCol===6?"sorted":""}" data-s="6">PIX ${arw(6)}</th>
+          <th class="${sortCol===6?"sorted":""}" data-s="6">Chave PIX ${arw(6)}</th>
         </tr></thead>
         <tbody>${f.length?f.map((m,i)=>`<tr>
           <td style="color:var(--muted)">${i+1}</td>
@@ -208,7 +259,7 @@ td.pix{font-size:11px;color:var(--muted);max-width:180px;overflow:hidden;text-ov
           <td class="num">${fmt(m.bruto)}</td>
           <td class="num">${fmt(m.desconto)}</td>
           <td class="num" style="font-weight:600">${fmt(m.liquido)}</td>
-          <td class="pix">${m.pix||"-"}</td>
+          <td class="pix">${fmtPix(m.pix)}</td>
         </tr>`).join(""):'<tr><td colspan="9" class="empty">Nenhum motorista</td></tr>'}</tbody>
       </table></div></div>`;
   }
@@ -235,7 +286,7 @@ td.pix{font-size:11px;color:var(--muted);max-width:180px;overflow:hidden;text-ov
         <button class="fbtn${baseAtiva==="Todas"?" active":""}" data-b="Todas">Todas</button>
         ${bases.map(b=>`<button class="fbtn${b===baseAtiva?" active":""}" data-b="${b}">${b}</button>`).join("")}
       </div>
-      <div class="search-box"><input type="text" placeholder="Buscar motorista, placa..." value="${busca}"></div>
+      <div class="toolbar"><div class="search-box"><input type="text" placeholder="Buscar motorista, placa..." value="${busca}"></div><button class="btn-pdf" id="btnPdf">📄 Exportar PDF</button></div>
       <div class="tablebox"><div class="tablescroll"><table>
         <thead><tr>
           <th style="width:36px">#</th>
@@ -298,7 +349,7 @@ td.pix{font-size:11px;color:var(--muted);max-width:180px;overflow:hidden;text-ov
         <button class="fbtn${baseAtiva==="Todas"?" active":""}" data-b="Todas">Todas</button>
         ${bases.map(b=>`<button class="fbtn${b===baseAtiva?" active":""}" data-b="${b}">${b}</button>`).join("")}
       </div>
-      <div class="search-box"><input type="text" placeholder="Buscar motorista, BR, ND..." value="${busca}"></div>
+      <div class="toolbar"><div class="search-box"><input type="text" placeholder="Buscar motorista, BR, ND..." value="${busca}"></div><button class="btn-pdf" id="btnPdf">📄 Exportar PDF</button></div>
       <div class="tablebox"><div class="tablescroll"><table>
         <thead><tr>
           <th style="width:36px">#</th>
@@ -345,6 +396,12 @@ td.pix{font-size:11px;color:var(--muted);max-width:180px;overflow:hidden;text-ov
     root.querySelectorAll("th[data-s]").forEach(th=>{th.onclick=()=>{const c=+th.dataset.s;if(sortCol===c)sortDir*=-1;else{sortCol=c;sortDir=1;}render();};});
     const inp=root.querySelector(".search-box input");
     if(inp){inp.oninput=()=>{busca=inp.value;render();};}
+    const pdfBtn=document.getElementById("btnPdf");
+    if(pdfBtn){pdfBtn.onclick=()=>{
+      const nomes={folha:"Folha de Pagamento",linehaul:"Line Haul",descontos:"Descontos ND"};
+      document.getElementById("print-info").textContent=nomes[secao]+" — "+labelQ(qAtiva)+(baseAtiva!=="Todas"?" — Base: "+baseAtiva:"")+" — WL Translog";
+      window.print();
+    };}
   }
   render();
 })();
